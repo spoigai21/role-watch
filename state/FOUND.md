@@ -2969,3 +2969,8 @@
   https://explore.jobs.netflix.net/careers/job/790319776460
 - *(quiet)* Netflix - Sr. Account Manager  
   https://explore.jobs.netflix.net/careers/job/790319779974
+
+## 2026-11-29 22:48
+
+- *(quiet)* Meta - Research Scientist Intern, PyTorch On-Device (PhD)  
+  https://www.metacareers.com/profile/job_details/1446699654285629/
