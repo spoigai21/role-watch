@@ -2974,3 +2974,12 @@
 
 - *(quiet)* Meta - Research Scientist Intern, PyTorch On-Device (PhD)  
   https://www.metacareers.com/profile/job_details/1446699654285629/
+
+## 2026-11-30 14:31
+
+- *(quiet)* Netflix - Manager, Brand Partnerships France  
+  https://explore.jobs.netflix.net/careers/job/790319803309
+- *(quiet)* Netflix - Senior Software Engineer (L5) — System Health, Validation & Insights Platform  
+  https://explore.jobs.netflix.net/careers/job/790319803494
+- *(quiet)* Netflix - Business Partner, Finance Procurement Operations  
+  https://explore.jobs.netflix.net/careers/job/790319796809
