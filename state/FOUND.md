@@ -3056,3 +3056,86 @@
   https://www.metacareers.com/profile/job_details/1954534635924920/
 - *(quiet)* Meta - Product Manager, WhatsApp  
   https://www.metacareers.com/profile/job_details/1768254047734742/
+
+## 2026-12-01 23:18
+
+- *(quiet)* Netflix - Senior Account Manager, Italy  
+  https://explore.jobs.netflix.net/careers/job/790319826076
+- *(quiet)* Netflix - Sales Partner (Japan)  
+  https://explore.jobs.netflix.net/careers/job/790319748933
+- *(quiet)* Netflix - Counsel, Data Privacy and Security Legal - APAC  
+  https://explore.jobs.netflix.net/careers/job/790319823140
+- *(quiet)* Netflix - Software Engineer 5 - TV Test Infrastructure  
+  https://explore.jobs.netflix.net/careers/job/790319836457
+- *(quiet)* Netflix - Senior Manager, Post Services  - UCAN Operations  
+  https://explore.jobs.netflix.net/careers/job/790319717521
+- *(quiet)* Netflix - Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027  
+  https://explore.jobs.netflix.net/careers/job/790319819644
+- *(quiet)* Netflix - Machine Learning/AI Scientist Intern (PhD), Summer 2027  
+  https://explore.jobs.netflix.net/careers/job/790319819645
+- *(quiet)* Meta - Software Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1169512242497565/
+- *(quiet)* Meta - Sourcing Manager  
+  https://www.metacareers.com/profile/job_details/1127956050235388/
+- *(quiet)* Meta - Data Center Central Planning Manager  
+  https://www.metacareers.com/profile/job_details/1455558566155624/
+- *(quiet)* Meta - Front End Software Engineer, Applied AI  
+  https://www.metacareers.com/profile/job_details/1519237106842550/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1387509373596400/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1666202004839210/
+- *(quiet)* Meta - Technical Program Manager, AI Infrastructure Systems  
+  https://www.metacareers.com/profile/job_details/967100973135420/
+- *(quiet)* Meta - Business Engineer  
+  https://www.metacareers.com/profile/job_details/975218902108371/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1605915334329942/
+- *(quiet)* Meta - Data Center Development Manager, Leasing  
+  https://www.metacareers.com/profile/job_details/29453201924346788/
+- *(quiet)* Meta - Manager, Materials Program Management  
+  https://www.metacareers.com/profile/job_details/1155500900226340/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1677541750669119/
+- *(quiet)* Meta - Software Engineer, Android  
+  https://www.metacareers.com/profile/job_details/4230828043875586/
+- *(quiet)* Meta - Global Strategic Sourcing Manager, Media  
+  https://www.metacareers.com/profile/job_details/1635127297560789/
+- *(quiet)* Meta - Application Engineer, Workday  
+  https://www.metacareers.com/profile/job_details/2187695801858288/
+- *(quiet)* Meta - Associate General Counsel, Incident Response  
+  https://www.metacareers.com/profile/job_details/1713750077025963/
+- *(quiet)* Meta - Social Media Lead, Infrastructure  
+  https://www.metacareers.com/profile/job_details/1827570578454236/
+- *(quiet)* Meta - Product Manager  
+  https://www.metacareers.com/profile/job_details/1560850396070890/
+- *(quiet)* Meta - Data Analyst  
+  https://www.metacareers.com/profile/job_details/1591600992721860/
+- *(quiet)* Meta - Associate General Counsel, Incident Response  
+  https://www.metacareers.com/profile/job_details/1497457532464784/
+- *(quiet)* Meta - Quality Insights Program Manager  
+  https://www.metacareers.com/profile/job_details/994500643654500/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1529347738955869/
+- *(quiet)* Meta - Partner Engineer  
+  https://www.metacareers.com/profile/job_details/1737156724682117/
+- *(quiet)* Meta - Research Scientist Intern, Applied Perception Science (PhD)  
+  https://www.metacareers.com/profile/job_details/1416472113892601/
+- *(quiet)* Meta - Applied AI Research - Voice AI Team, Meta Superintelligence Lab  
+  https://www.metacareers.com/profile/job_details/1731832351704749/
+- *(quiet)* Meta - Marketing Operations Manager, AI &amp; Automation Strategy  
+  https://www.metacareers.com/profile/job_details/1467618968078530/
+- *(quiet)* Meta - Studio Operations Producer - Industrial Design  
+  https://www.metacareers.com/profile/job_details/1826397528687194/
+- *(quiet)* Meta - Electrical Engineer, Power  
+  https://www.metacareers.com/profile/job_details/1157056557317843/
+- *(quiet)* Meta - Law Enforcement Investigations Analyst  
+  https://www.metacareers.com/profile/job_details/3015735618772218/
+- *(quiet)* Meta - MOFE Deployment  
+  https://www.metacareers.com/profile/job_details/1087653793621198/
+- *(quiet)* Meta - Applied Research Scientist  
+  https://www.metacareers.com/profile/job_details/1585606426933282/
+- *(quiet)* Meta - Research Scientist Intern, AI Core Machine Learning (MSc)  
+  https://www.metacareers.com/profile/job_details/2381366716034460/
+- *(quiet)* Meta - Data Center Infrastructure Equipment Supply Chain Strategy and Transformation Lead  
+  https://www.metacareers.com/profile/job_details/1178322127884246/
