@@ -2983,3 +2983,76 @@
   https://explore.jobs.netflix.net/careers/job/790319803494
 - *(quiet)* Netflix - Business Partner, Finance Procurement Operations  
   https://explore.jobs.netflix.net/careers/job/790319796809
+
+## 2026-12-01 04:54
+
+- *(quiet)* Netflix - Solutions Engineer L5, JavaScript Platform  
+  https://explore.jobs.netflix.net/careers/job/790319807223
+- *(quiet)* Netflix - Solutions Engineer L5, Java Platform  
+  https://explore.jobs.netflix.net/careers/job/790319807227
+- *(quiet)* Netflix - AV Producer (Marketing Post-Production) - 12 month FTC  
+  https://explore.jobs.netflix.net/careers/job/790319810079
+- *(quiet)* Netflix - Manager, Talent Tech Engineering  
+  https://explore.jobs.netflix.net/careers/job/790319816118
+- *(quiet)* Netflix - Software Engineer 5 - Ads Account Foundations  
+  https://explore.jobs.netflix.net/careers/job/790319816796
+- *(quiet)* Netflix - Software Engineer 5 - Creative Studio  
+  https://explore.jobs.netflix.net/careers/job/790319816797
+- *(quiet)* Meta - Strategic Sourcing Manager, Data Operations  
+  https://www.metacareers.com/profile/job_details/1149889220754026/
+- *(quiet)* Meta - Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)  
+  https://www.metacareers.com/profile/job_details/4748097332169551/
+- *(quiet)* Meta - Production Engineering Director, Network  
+  https://www.metacareers.com/profile/job_details/1207919841899804/
+- *(quiet)* Meta - HW Control Management/FW Engineer, AI Accelerator Module  
+  https://www.metacareers.com/profile/job_details/1459589055687879/
+- *(quiet)* Meta - Quality Systems Engineer, Health Devices  
+  https://www.metacareers.com/profile/job_details/29399324083017473/
+- *(quiet)* Meta - Research Scientist Intern, AI Core Machine Learning (PhD)   
+  https://www.metacareers.com/profile/job_details/2725531314532977/
+- *(quiet)* Meta - Social Media Lead, Infrastructure  
+  https://www.metacareers.com/profile/job_details/1410509850868871/
+- *(quiet)* Meta - Technical Program Manager- Central Integrity   
+  https://www.metacareers.com/profile/job_details/1421237029757490/
+- *(quiet)* Meta - Mechanical Engineer, Softgoods Engineering, Meta Robotics Studio  
+  https://www.metacareers.com/profile/job_details/972250002352214/
+- *(quiet)* Meta - Electrical Engineer, Robotics Hardware  
+  https://www.metacareers.com/profile/job_details/1903224414369021/
+- *(quiet)* Meta - Commercial Sourcing Manager, Custom Silicon  
+  https://www.metacareers.com/profile/job_details/1291096163218234/
+- *(quiet)* Meta - Integration Engineer, Robotics Systems &amp; Reliability  
+  https://www.metacareers.com/profile/job_details/1133760199452258/
+- *(quiet)* Meta - Fleet Operations Manager, Data Center  
+  https://www.metacareers.com/profile/job_details/1447885853675185/
+- *(quiet)* Meta - Software Engineer, MTIA-SW Foundation  
+  https://www.metacareers.com/profile/job_details/1750192882715619/
+- *(quiet)* Meta - Forward Deployed Engineer, Enterprise AI  
+  https://www.metacareers.com/profile/job_details/1610270957450121/
+- *(quiet)* Meta - Hardware Quality Engineer, Health Devices Post-Market Surveillance  
+  https://www.metacareers.com/profile/job_details/2119299622056207/
+- *(quiet)* Meta - Technical Program Manager, Infrastructure Security Engineering  
+  https://www.metacareers.com/profile/job_details/4726371274242127/
+- *(quiet)* Meta - Business Analytics, Intern  
+  https://www.metacareers.com/profile/job_details/1848532899621521/
+- *(quiet)* Meta - Capacity Strategy &amp; Planning Manager Lead  
+  https://www.metacareers.com/profile/job_details/1947519689546078/
+- *(quiet)* Meta - Integrated Marketing Director, Public Affairs Marketing  
+  https://www.metacareers.com/profile/job_details/1131714552795071/
+- *(quiet)* Meta - Research Scientist, Applied AI &#x2013; AI Specialist, Technical Leadership  
+  https://www.metacareers.com/profile/job_details/1602887798274791/
+- *(quiet)* Meta - Full Stack Engineer (Technical Leadership), Central Integrity  
+  https://www.metacareers.com/profile/job_details/1138733225410026/
+- *(quiet)* Meta - Research Scientist Intern, Optical Metrology (PhD)  
+  https://www.metacareers.com/profile/job_details/1454731929468335/
+- *(quiet)* Meta - Engineering Manager, Enterprise Solutions - EMEA   
+  https://www.metacareers.com/profile/job_details/1638042967801474/
+- *(quiet)* Meta - Partner Marketing Manager  
+  https://www.metacareers.com/profile/job_details/1927505347943256/
+- *(quiet)* Meta - KYC Program Manager  
+  https://www.metacareers.com/profile/job_details/946834945034360/
+- *(quiet)* Meta - Forward Deployed Engineer, Enterprise AI (EMEA)  
+  https://www.metacareers.com/profile/job_details/1182314127688102/
+- *(quiet)* Meta - Forward Deployed Engineer, Enterprise AI (EMEA)  
+  https://www.metacareers.com/profile/job_details/1954534635924920/
+- *(quiet)* Meta - Product Manager, WhatsApp  
+  https://www.metacareers.com/profile/job_details/1768254047734742/
