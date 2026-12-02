@@ -3139,3 +3139,56 @@
   https://www.metacareers.com/profile/job_details/2381366716034460/
 - *(quiet)* Meta - Data Center Infrastructure Equipment Supply Chain Strategy and Transformation Lead  
   https://www.metacareers.com/profile/job_details/1178322127884246/
+
+## 2026-12-02 18:17
+
+- *(quiet)* Netflix - Sr. Account Manager (UK) 12 Month Fixed Term Contract  
+  https://explore.jobs.netflix.net/careers/job/790319849288
+- *(quiet)* Netflix - Senior Software Engineer 4/5 - Change Acceleration  
+  https://explore.jobs.netflix.net/careers/job/790319849811
+- *(quiet)* Netflix - Senior Manager, Communications - Product & Technology  
+  https://explore.jobs.netflix.net/careers/job/790319839467
+- *(quiet)* Netflix - Post Production Manager DACH  
+  https://explore.jobs.netflix.net/careers/job/790319827147
+- *(quiet)* Meta - Software Engineer, Product  
+  https://www.metacareers.com/profile/job_details/1363855972571235/
+- *(quiet)* Meta - Manager, Production Engineering  
+  https://www.metacareers.com/profile/job_details/922440380285797/
+- *(quiet)* Meta - Data Scientist, Product  
+  https://www.metacareers.com/profile/job_details/1743217741138980/
+- *(quiet)* Meta - Data Scientist, Infrastructure Finance  
+  https://www.metacareers.com/profile/job_details/1499910615329016/
+- *(quiet)* Meta - Data Analyst - Security, Integrity, and Investigations  
+  https://www.metacareers.com/profile/job_details/1812981103146688/
+- *(quiet)* Meta - QA Engineering Lead  
+  https://www.metacareers.com/profile/job_details/1770756214025450/
+- *(quiet)* Meta - Software Engineer Manager  
+  https://www.metacareers.com/profile/job_details/1592115461828410/
+- *(quiet)* Meta - Data Science Manager  
+  https://www.metacareers.com/profile/job_details/1975850793819657/
+- *(quiet)* Meta - Software Engineer, Product  
+  https://www.metacareers.com/profile/job_details/2536089640240663/
+- *(quiet)* Meta - Network Engineer, Operations &amp; Support  
+  https://www.metacareers.com/profile/job_details/1144150771353094/
+- *(quiet)* Meta - ASIC Engineer, Design  
+  https://www.metacareers.com/profile/job_details/1147445061365303/
+- *(quiet)* Meta - Compensation Business Partner, Tech  
+  https://www.metacareers.com/profile/job_details/2703881950027799/
+- *(quiet)* Meta - Full Stack Software Engineer, Applied AI  
+  https://www.metacareers.com/profile/job_details/1224473440536433/
+- *(quiet)* Meta - Technical Program Manager, Host Networking Products  
+  https://www.metacareers.com/profile/job_details/1728377512539479/
+- *(quiet)* Meta - Account Manager  
+  https://www.metacareers.com/profile/job_details/1835802877704092/
+- *(quiet)* Meta - Demo Operations Program Manager  
+  https://www.metacareers.com/profile/job_details/1915491739642673/
+- *(quiet)* Meta - Data Center Central Planning Lead  
+  https://www.metacareers.com/profile/job_details/1837367910864605/
+- *(quiet)* Meta - Embedded Software Engineer  
+  https://www.metacareers.com/profile/job_details/1137367475741454/
+- *(quiet)* Meta - Director, Data Engineering   
+  https://www.metacareers.com/profile/job_details/1788234746348915/
+- *(quiet)* Meta - Program Manager, Integrity AI Systems  
+  https://www.metacareers.com/profile/job_details/1432867485580865/
+- *(quiet)* Meta - Program Manager, Creator Evals  
+  https://www.metacareers.com/profile/job_details/1699999811784280/
