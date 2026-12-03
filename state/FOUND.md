@@ -3192,3 +3192,96 @@
   https://www.metacareers.com/profile/job_details/1432867485580865/
 - *(quiet)* Meta - Program Manager, Creator Evals  
   https://www.metacareers.com/profile/job_details/1699999811784280/
+
+## 2026-12-03 19:37
+
+- *(quiet)* Netflix - Sr. Account Manager (APAC - Export)  
+  https://explore.jobs.netflix.net/careers/job/790319863140
+- *(quiet)* Netflix - Senior Software Engineer 5 — Ops Enablement Engineering  
+  https://explore.jobs.netflix.net/careers/job/790313667677
+- *(quiet)* Netflix - Talent Coordinator - EMEA  
+  https://explore.jobs.netflix.net/careers/job/790319869875
+- *(quiet)* Netflix - AV Builds Engineer  
+  https://explore.jobs.netflix.net/careers/job/790319854842
+- *(quiet)* Netflix - Coordinator, Cue Sheets  
+  https://explore.jobs.netflix.net/careers/job/790319860473
+- *(quiet)* Meta - Data Engineer  
+  https://www.metacareers.com/profile/job_details/1173031435454273/
+- *(quiet)* Meta - Research Scientist Intern, Robotics Sim-to-Real Learning (PhD)  
+  https://www.metacareers.com/profile/job_details/2080894872740181/
+- *(quiet)* Meta - Program Manager, Risk &amp; Compliance  
+  https://www.metacareers.com/profile/job_details/1172427161942364/
+- *(quiet)* Meta - Technical Program Manager  
+  https://www.metacareers.com/profile/job_details/3096197750717918/
+- *(quiet)* Meta - Software Development Manager  
+  https://www.metacareers.com/profile/job_details/1136075812163918/
+- *(quiet)* Meta - Public Policy Manager, Consumer Safety and Threat Disruption  
+  https://www.metacareers.com/profile/job_details/1035216852172527/
+- *(quiet)* Meta - Research Scientist, Central Applied Science  
+  https://www.metacareers.com/profile/job_details/1505453715043868/
+- *(quiet)* Meta - Audio Systems Engineer  
+  https://www.metacareers.com/profile/job_details/2678302999302584/
+- *(quiet)* Meta - Data Science Manager  
+  https://www.metacareers.com/profile/job_details/1781651163035196/
+- *(quiet)* Meta - Technical Program Manager  
+  https://www.metacareers.com/profile/job_details/1545937510000337/
+- *(quiet)* Meta - Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1760115831936752/
+- *(quiet)* Meta - Research Scientist  
+  https://www.metacareers.com/profile/job_details/1422641519995485/
+- *(quiet)* Meta - QA Engineering Manager  
+  https://www.metacareers.com/profile/job_details/967578636223373/
+- *(quiet)* Meta - Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1094421506334531/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1515325607094247/
+- *(quiet)* Meta - Software Engineer, Product  
+  https://www.metacareers.com/profile/job_details/1763059401583227/
+- *(quiet)* Meta - Data Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1883574986327151/
+- *(quiet)* Meta - QA Engineering Lead  
+  https://www.metacareers.com/profile/job_details/4483415528538315/
+- *(quiet)* Meta - Data Scientist, Analytics  
+  https://www.metacareers.com/profile/job_details/1784443709546878/
+- *(quiet)* Meta - Software Engineer (Android)  
+  https://www.metacareers.com/profile/job_details/1598332891844375/
+- *(quiet)* Meta - Product Manager  
+  https://www.metacareers.com/profile/job_details/1753127672585918/
+- *(quiet)* Meta - Research Scientist Intern, Agentic Robot Policy (PhD)  
+  https://www.metacareers.com/profile/job_details/2145755106044175/
+- *(quiet)* Meta - Electrical Engineer, Power  
+  https://www.metacareers.com/profile/job_details/2796083947476381/
+- *(quiet)* Meta - NPI Program Manager, AI/ML Hardware Engineering  
+  https://www.metacareers.com/profile/job_details/2272711290256087/
+- *(quiet)* Meta - Backend Engineer, Central Integrity  
+  https://www.metacareers.com/profile/job_details/1852411295782141/
+- *(quiet)* Meta - Offensive Security Engineer  
+  https://www.metacareers.com/profile/job_details/27968373952839214/
+- *(quiet)* Meta - Network Strategy Manager, Network Investments  
+  https://www.metacareers.com/profile/job_details/1619401159514453/
+- *(quiet)* Meta - Strategic Sourcing Manager - Marketing  
+  https://www.metacareers.com/profile/job_details/1715502906802093/
+- *(quiet)* Meta - Network Engineer, Operations &amp; Support  
+  https://www.metacareers.com/profile/job_details/2277624556523266/
+- *(quiet)* Meta - Software Engineering Manager  
+  https://www.metacareers.com/profile/job_details/28247714948264084/
+- *(quiet)* Meta - Data Engineer, Analytics  
+  https://www.metacareers.com/profile/job_details/1483189480405544/
+- *(quiet)* Meta - Connectivity Systems Engineer - Edge &amp; Network Systems - Foundation Design  
+  https://www.metacareers.com/profile/job_details/1831974927732105/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1037179879398665/
+- *(quiet)* Meta - Machine Learning Engineer, Central Integrity  
+  https://www.metacareers.com/profile/job_details/1121116250792996/
+- *(quiet)* Meta - Security Analyst Investigator  
+  https://www.metacareers.com/profile/job_details/1639100067421905/
+- *(quiet)* Meta - Critical Response Operations Manager  
+  https://www.metacareers.com/profile/job_details/1190181430630344/
+- *(quiet)* Meta - Technical Program Manager  
+  https://www.metacareers.com/profile/job_details/1123698427147599/
+- *(quiet)* Meta - Product Manager  
+  https://www.metacareers.com/profile/job_details/1120829097246122/
+- *(quiet)* Meta - UX Research Scientist  
+  https://www.metacareers.com/profile/job_details/1612644337209778/
+- *(quiet)* Meta - Technical Program Manager  
+  https://www.metacareers.com/profile/job_details/2008068076557032/
