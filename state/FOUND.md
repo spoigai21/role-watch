@@ -3354,3 +3354,22 @@
   https://www.metacareers.com/profile/job_details/1834749594231798/
 - *(quiet)* Meta - Hardware Engineer, PCB Layout  
   https://www.metacareers.com/profile/job_details/29735894042711656/
+
+## 2026-12-04 18:47
+
+- *(quiet)* Netflix - Social Creative Manager,  Brand Creative Studio, EMEA  
+  https://explore.jobs.netflix.net/careers/job/790319888467
+- *(quiet)* Netflix - Program Manager 5, Developer Education - Content & Business Products  
+  https://explore.jobs.netflix.net/careers/job/790319896904
+- *(quiet)* Meta - Software Engineering Manager, Systems  
+  https://www.metacareers.com/profile/job_details/1054165353916969/
+- *(quiet)* Meta - Research Scientist - FAIR  
+  https://www.metacareers.com/profile/job_details/1541306731151489/
+- *(quiet)* Meta - Project Manager, Paid-Content Support Horizontal, Integrity Operations  
+  https://www.metacareers.com/profile/job_details/1178517497941029/
+- *(quiet)* Meta - Infrastructure Supply Chain Capacity Engineer - Business Enablement    
+  https://www.metacareers.com/profile/job_details/1954243639287507/
+- *(quiet)* Meta - Research Engineer, Monetization GenAI  
+  https://www.metacareers.com/profile/job_details/1680115287104102/
+- *(quiet)* Meta - Electrical Engineer, Power  
+  https://www.metacareers.com/profile/job_details/1010403672130173/
