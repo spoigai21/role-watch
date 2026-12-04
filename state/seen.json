@@ -1,5 +1,5 @@
 {
- "_meta_checked": 1796326631.181289,
+ "_meta_checked": 1796378340.366002,
  "meta:1001245402541256": {
   "title": null
  },
@@ -813,6 +813,9 @@
  "meta:1106176811795569": {
   "title": "Software Engineer (Technical Leadership)"
  },
+ "meta:1106268175728099": {
+  "title": "Application Security Engineer"
+ },
  "meta:1106356978473637": {
   "title": "Silicon Packaging Engineer"
  },
@@ -1116,6 +1119,9 @@
  "meta:1134731036124414": {
   "title": "QA Engineering Lead (AI)"
  },
+ "meta:1134774042605714": {
+  "title": "Research Scientist, Content Machine Learning"
+ },
  "meta:1134883748976209": {
   "title": "Signal Integrity Intern"
  },
@@ -1275,6 +1281,9 @@
  "meta:1153892830625320": {
   "title": "Partner Engineer"
  },
+ "meta:1153987310666365": {
+  "title": "Product Growth Analyst"
+ },
  "meta:1154573427521292": {
   "title": "Software Engineer - Backend, Standalone Apps Team"
  },
@@ -1287,6 +1296,9 @@
  "meta:1155500900226340": {
   "title": "Manager, Materials Program Management"
  },
+ "meta:1156146153818012": {
+  "title": "Data Center Conceptual Cost Lead"
+ },
  "meta:1157056557317843": {
   "title": "Electrical Engineer, Power"
  },
@@ -1298,6 +1310,9 @@
  },
  "meta:1158829233342350": {
   "title": "Research Scientist Intern, Diffractive Optics (PhD)"
+ },
+ "meta:1158902783511274": {
+  "title": "Product Designer"
  },
  "meta:1159789876480295": {
   "title": "Director - Data Scientist"
@@ -1322,6 +1337,9 @@
  },
  "meta:1163507972671947": {
   "title": "Research Scientist Intern,  Generative AI &amp; Computational Photography (PhD)"
+ },
+ "meta:1163580583132442": {
+  "title": "Infrastructure Planning Lead"
  },
  "meta:1165042456088759": {
   "title": "Program Manager, Product Immersion and Testing"
@@ -1358,6 +1376,9 @@
  },
  "meta:1169647092254330": {
   "title": "Software Engineer, Audio"
+ },
+ "meta:1169766849345597": {
+  "title": "ASIC Engineer, Infrastructure Specialist"
  },
  "meta:1170257138809869": {
   "title": "Market Specialist, Global Response Operations, Pakistan Urdu"
@@ -1577,6 +1598,9 @@
  },
  "meta:1309119481106531": {
   "title": null
+ },
+ "meta:1310288807920198": {
+  "title": "Finance Operations Manager"
  },
  "meta:1310610557806641": {
   "title": "Account Executive, Model AI API (London)"
@@ -2028,6 +2052,9 @@
  "meta:1409023594529409": {
   "title": null
  },
+ "meta:1409421377908491": {
+  "title": "Software Engineer, Machine Learning"
+ },
  "meta:1409968454314471": {
   "title": null
  },
@@ -2090,6 +2117,9 @@
  },
  "meta:1416729040340545": {
   "title": null
+ },
+ "meta:1416850493594663": {
+  "title": "Technical Supply Chain Specialist, Source-To-Pay "
  },
  "meta:1416898639859504": {
   "title": "Cloud Production Platform Engineer"
@@ -2202,6 +2232,9 @@
  "meta:1431414232228373": {
   "title": null
  },
+ "meta:1431478165395972": {
+  "title": "Embedded Software Engineer"
+ },
  "meta:1432026545801796": {
   "title": "KYC Program Manager"
  },
@@ -2306,6 +2339,9 @@
  },
  "meta:1445092670383137": {
   "title": "Regulatory Non-Financial Reporting Manager"
+ },
+ "meta:1445213874347438": {
+  "title": "Commercial Sourcing Manager, ODM"
  },
  "meta:1445318067460987": {
   "title": "Software Engineer, Machine Learning"
@@ -2480,6 +2516,9 @@
  },
  "meta:1467868595268107": {
   "title": "Finance Director, Infrastructure &amp; AI Business Operations"
+ },
+ "meta:1469513825336753": {
+  "title": "Machine Learning Software Engineer, Agent Transformation Accelerator"
  },
  "meta:1469752631642156": {
   "title": "DPU IO Architect, Infrastructure Silicon "
@@ -2735,6 +2774,9 @@
  },
  "meta:1518652975863188": {
   "title": null
+ },
+ "meta:1518853573498645": {
+  "title": "Manager, Wearables Product Growth"
  },
  "meta:1519237106842550": {
   "title": "Front End Software Engineer, Applied AI"
@@ -3032,6 +3074,9 @@
  },
  "meta:1584033410435097": {
   "title": "Research Scientist Intern, Smart Glasses in Wearables AI (PhD)"
+ },
+ "meta:1584046418118241": {
+  "title": "AI Research Scientist, Robotics"
  },
  "meta:1585606426933282": {
   "title": "Applied Research Scientist"
@@ -3435,6 +3480,9 @@
  "meta:1645503493182815": {
   "title": null
  },
+ "meta:1646009773340430": {
+  "title": "Product Designer"
+ },
  "meta:1647111540287326": {
   "title": "Principal Strategic Sourcing Manager- Muse Gadgets"
  },
@@ -3680,6 +3728,9 @@
  },
  "meta:1683903403071591": {
   "title": "DFX Engineering Intern"
+ },
+ "meta:1685587459881453": {
+  "title": "Data Engineer"
  },
  "meta:1685872255913876": {
   "title": "Data Center Production Operations Engineer"
@@ -3929,6 +3980,9 @@
  },
  "meta:1742095083544437": {
   "title": "Business Development Manager, AI Partnerships"
+ },
+ "meta:1742298494281593": {
+  "title": "Community Engagement Manager"
  },
  "meta:1742722760127197": {
   "title": null
@@ -4443,6 +4497,9 @@
  "meta:1832390484751700": {
   "title": "Research Scientist Intern, Humanoid Control &amp; Dexterous Manipulation (PhD)"
  },
+ "meta:1834749594231798": {
+  "title": "Research Scientist, Demography and Survey Sciences (PhD)"
+ },
  "meta:1835085350982477": {
   "title": null
  },
@@ -4656,6 +4713,9 @@
  "meta:1915548039852135": {
   "title": "Security Engineer Lead, Security Foundations"
  },
+ "meta:1917812989595860": {
+  "title": "Engagement Business Partner"
+ },
  "meta:1918517186200292": {
   "title": "Global Security Core Technology Director"
  },
@@ -4676,6 +4736,9 @@
  },
  "meta:1927854174849079": {
   "title": "Marketing Science Partner, Northern Europe"
+ },
+ "meta:1930510924778158": {
+  "title": "Security Engineer, Incident Response"
  },
  "meta:1931026907586265": {
   "title": null
@@ -5592,6 +5655,9 @@
  "meta:2288055238639571": {
   "title": "Camera Systems Engineer"
  },
+ "meta:2290343768487628": {
+  "title": "Production Systems Engineer, Edge"
+ },
  "meta:2292850581449209": {
   "title": "Battery Systems Engineer"
  },
@@ -5796,6 +5862,9 @@
  "meta:2420642692010378": {
   "title": "Software Engineer, Systems and Infrastructure"
  },
+ "meta:2421488678622640": {
+  "title": "Litigation Counsel, LATAM Disputes"
+ },
  "meta:2427518974400386": {
   "title": null
  },
@@ -5882,6 +5951,9 @@
  },
  "meta:2529575007506721": {
   "title": "AI Research Scientist (Technical Leadership)"
+ },
+ "meta:2534705430272869": {
+  "title": "Compensation Lead"
  },
  "meta:2535222523640873": {
   "title": "Product Security Engineer, Intern (Summer 2027)"
@@ -6393,6 +6465,9 @@
  "meta:29676681202017689": {
   "title": "Recruiter"
  },
+ "meta:29735894042711656": {
+  "title": "Hardware Engineer, PCB Layout"
+ },
  "meta:2978982495789572": {
   "title": null
  },
@@ -6683,6 +6758,9 @@
  },
  "meta:4081524855487459": {
   "title": "Software Engineer, Systems"
+ },
+ "meta:4083461398622907": {
+  "title": "Director, Strategic Initiatives"
  },
  "meta:4094243844043267": {
   "title": null
@@ -7541,6 +7619,9 @@
  },
  "meta:989949360104790": {
   "title": "Software Engineer, Systems (Games and Interactive Experiences)"
+ },
+ "meta:990663340392816": {
+  "title": "Director, Business Lead - Marketing "
  },
  "meta:990953733995858": {
   "title": null
@@ -8660,5 +8741,23 @@
  },
  "netflix:790319869875": {
   "title": "Talent Coordinator - EMEA"
+ },
+ "netflix:790319878697": {
+  "title": "Security Engineer (L5), Compliance & Audit"
+ },
+ "netflix:790319879891": {
+  "title": "Business Security Partner (L5)"
+ },
+ "netflix:790319879926": {
+  "title": "AV Events Engineer"
+ },
+ "netflix:790319881796": {
+  "title": "AP Payments Specialist"
+ },
+ "netflix:790319884072": {
+  "title": "Manager, Brand Partnerships, China Export & Pan-Regional (Singapore)"
+ },
+ "netflix:790319885746": {
+  "title": "Administrative Assistant, Documentary Film, UK"
  }
 }

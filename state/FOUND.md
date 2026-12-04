@@ -3285,3 +3285,72 @@
   https://www.metacareers.com/profile/job_details/1612644337209778/
 - *(quiet)* Meta - Technical Program Manager  
   https://www.metacareers.com/profile/job_details/2008068076557032/
+
+## 2026-12-04 09:59
+
+- *(quiet)* Netflix - AP Payments Specialist  
+  https://explore.jobs.netflix.net/careers/job/790319881796
+- *(quiet)* Netflix - Administrative Assistant, Documentary Film, UK  
+  https://explore.jobs.netflix.net/careers/job/790319885746
+- *(quiet)* Netflix - Manager, Brand Partnerships, China Export & Pan-Regional (Singapore)  
+  https://explore.jobs.netflix.net/careers/job/790319884072
+- *(quiet)* Netflix - Security Engineer (L5), Compliance & Audit  
+  https://explore.jobs.netflix.net/careers/job/790319878697
+- *(quiet)* Netflix - Business Security Partner (L5)  
+  https://explore.jobs.netflix.net/careers/job/790319879891
+- *(quiet)* Netflix - AV Events Engineer  
+  https://explore.jobs.netflix.net/careers/job/790319879926
+- *(quiet)* Meta - ASIC Engineer, Infrastructure Specialist  
+  https://www.metacareers.com/profile/job_details/1169766849345597/
+- *(quiet)* Meta - Technical Supply Chain Specialist, Source-To-Pay   
+  https://www.metacareers.com/profile/job_details/1416850493594663/
+- *(quiet)* Meta - Finance Operations Manager  
+  https://www.metacareers.com/profile/job_details/1310288807920198/
+- *(quiet)* Meta - Litigation Counsel, LATAM Disputes  
+  https://www.metacareers.com/profile/job_details/2421488678622640/
+- *(quiet)* Meta - Compensation Lead  
+  https://www.metacareers.com/profile/job_details/2534705430272869/
+- *(quiet)* Meta - Director, Business Lead - Marketing   
+  https://www.metacareers.com/profile/job_details/990663340392816/
+- *(quiet)* Meta - AI Research Scientist, Robotics  
+  https://www.metacareers.com/profile/job_details/1584046418118241/
+- *(quiet)* Meta - Community Engagement Manager  
+  https://www.metacareers.com/profile/job_details/1742298494281593/
+- *(quiet)* Meta - Production Systems Engineer, Edge  
+  https://www.metacareers.com/profile/job_details/2290343768487628/
+- *(quiet)* Meta - Research Scientist, Content Machine Learning  
+  https://www.metacareers.com/profile/job_details/1134774042605714/
+- *(quiet)* Meta - Manager, Wearables Product Growth  
+  https://www.metacareers.com/profile/job_details/1518853573498645/
+- *(quiet)* Meta - Director, Strategic Initiatives  
+  https://www.metacareers.com/profile/job_details/4083461398622907/
+- *(quiet)* Meta - Data Engineer  
+  https://www.metacareers.com/profile/job_details/1685587459881453/
+- *(quiet)* Meta - Product Growth Analyst  
+  https://www.metacareers.com/profile/job_details/1153987310666365/
+- *(quiet)* Meta - Security Engineer, Incident Response  
+  https://www.metacareers.com/profile/job_details/1930510924778158/
+- *(quiet)* Meta - Embedded Software Engineer  
+  https://www.metacareers.com/profile/job_details/1431478165395972/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/1409421377908491/
+- *(quiet)* Meta - Commercial Sourcing Manager, ODM  
+  https://www.metacareers.com/profile/job_details/1445213874347438/
+- *(quiet)* Meta - Data Center Conceptual Cost Lead  
+  https://www.metacareers.com/profile/job_details/1156146153818012/
+- *(quiet)* Meta - Infrastructure Planning Lead  
+  https://www.metacareers.com/profile/job_details/1163580583132442/
+- *(quiet)* Meta - Machine Learning Software Engineer, Agent Transformation Accelerator  
+  https://www.metacareers.com/profile/job_details/1469513825336753/
+- *(quiet)* Meta - Product Designer  
+  https://www.metacareers.com/profile/job_details/1158902783511274/
+- *(quiet)* Meta - Product Designer  
+  https://www.metacareers.com/profile/job_details/1646009773340430/
+- *(quiet)* Meta - Application Security Engineer  
+  https://www.metacareers.com/profile/job_details/1106268175728099/
+- *(quiet)* Meta - Engagement Business Partner  
+  https://www.metacareers.com/profile/job_details/1917812989595860/
+- *(quiet)* Meta - Research Scientist, Demography and Survey Sciences (PhD)  
+  https://www.metacareers.com/profile/job_details/1834749594231798/
+- *(quiet)* Meta - Hardware Engineer, PCB Layout  
+  https://www.metacareers.com/profile/job_details/29735894042711656/
