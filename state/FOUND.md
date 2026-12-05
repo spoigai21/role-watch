@@ -3404,3 +3404,16 @@
   https://www.metacareers.com/profile/job_details/1834406821005384/
 - *(quiet)* Meta - Software Engineer  
   https://www.metacareers.com/profile/job_details/1716715563447639/
+
+## 2026-12-05 09:22
+
+- *(quiet)* Netflix - Administrative Assistant, Documentary & Animation Awards  
+  https://explore.jobs.netflix.net/careers/job/790319901173
+- *(quiet)* Netflix - Program Manager, Ads Live Operations  
+  https://explore.jobs.netflix.net/careers/job/790319901209
+- *(quiet)* Meta - Community Engagement Manager  
+  https://www.metacareers.com/profile/job_details/1020196697820339/
+- *(quiet)* Meta - Community Engagement Manager  
+  https://www.metacareers.com/profile/job_details/2307769016456044/
+- *(quiet)* Meta - Director, Developer Marketing  
+  https://www.metacareers.com/profile/job_details/1796086678097630/
