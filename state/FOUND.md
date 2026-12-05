@@ -3373,3 +3373,34 @@
   https://www.metacareers.com/profile/job_details/1680115287104102/
 - *(quiet)* Meta - Electrical Engineer, Power  
   https://www.metacareers.com/profile/job_details/1010403672130173/
+
+## 2026-12-05 01:24
+
+- *(quiet)* Netflix - Software Engineer – Model Development and Management, AI Platform  
+  https://explore.jobs.netflix.net/careers/job/790319899435
+- *(quiet)* Netflix - Animation Supervisor  
+  https://explore.jobs.netflix.net/careers/job/790319880291
+- *(quiet)* Meta - Community Engagement Manager  
+  https://www.metacareers.com/profile/job_details/1135337332741322/
+- *(quiet)* Meta - Business Operations Partner, AI Platforms &amp; Infrastructure   
+  https://www.metacareers.com/profile/job_details/1165956655947586/
+- *(quiet)* Meta - Backend Engineer (Technical Leadership), Product Risk &amp; Compliance  
+  https://www.metacareers.com/profile/job_details/2415511932187448/
+- *(quiet)* Meta - eDiscovery &amp; Information Governance Team - Forensic Technology Lead  
+  https://www.metacareers.com/profile/job_details/1672537357692432/
+- *(quiet)* Meta - Consumer Communications Manager, WhatsApp  
+  https://www.metacareers.com/profile/job_details/1474151481567536/
+- *(quiet)* Meta - Director Production Engineering, Monetization  
+  https://www.metacareers.com/profile/job_details/1675758154048526/
+- *(quiet)* Meta - Product Design Intern, Human Interface  
+  https://www.metacareers.com/profile/job_details/975658808735541/
+- *(quiet)* Meta - Law Enforcement Outreach Manager  
+  https://www.metacareers.com/profile/job_details/1156941726888529/
+- *(quiet)* Meta - Head of Audio Strategy, Executive Communications  
+  https://www.metacareers.com/profile/job_details/1320983680173629/
+- *(quiet)* Meta - Research Scientist - FAIR  
+  https://www.metacareers.com/profile/job_details/29231985269791524/
+- *(quiet)* Meta - Director of Engineering, Machine Learning  
+  https://www.metacareers.com/profile/job_details/1834406821005384/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1716715563447639/
