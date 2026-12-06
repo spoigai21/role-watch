@@ -3417,3 +3417,8 @@
   https://www.metacareers.com/profile/job_details/2307769016456044/
 - *(quiet)* Meta - Director, Developer Marketing  
   https://www.metacareers.com/profile/job_details/1796086678097630/
+
+## 2026-12-06 16:23
+
+- *(quiet)* Meta - Partner Solutions Manager, ISV Ecosystem  
+  https://www.metacareers.com/profile/job_details/1680738306922736/
