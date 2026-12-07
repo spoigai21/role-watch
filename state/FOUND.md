@@ -3422,3 +3422,12 @@
 
 - *(quiet)* Meta - Partner Solutions Manager, ISV Ecosystem  
   https://www.metacareers.com/profile/job_details/1680738306922736/
+
+## 2026-12-07 14:17
+
+- *(quiet)* Netflix - Associate F&S, Content EMEA  
+  https://explore.jobs.netflix.net/careers/job/790319918842
+- *(quiet)* Meta - Software Engineer, Android  
+  https://www.metacareers.com/profile/job_details/1707885460952119/
+- *(quiet)* Meta - Client Partner  
+  https://www.metacareers.com/profile/job_details/1760057165819699/
