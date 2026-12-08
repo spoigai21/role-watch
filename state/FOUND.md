@@ -3431,3 +3431,50 @@
   https://www.metacareers.com/profile/job_details/1707885460952119/
 - *(quiet)* Meta - Client Partner  
   https://www.metacareers.com/profile/job_details/1760057165819699/
+
+## 2026-12-08 03:36
+
+- *(quiet)* Netflix - Manager, F&S, Ads Revenue & Yield Analytics - UCAN  
+  https://explore.jobs.netflix.net/careers/job/790319933471
+- *(quiet)* Meta - Administrative Specialist  
+  https://www.metacareers.com/profile/job_details/1365981562226640/
+- *(quiet)* Meta - Product Quality Engineer  
+  https://www.metacareers.com/profile/job_details/1707292887583918/
+- *(quiet)* Meta - Centralized Executive Support Manager  
+  https://www.metacareers.com/profile/job_details/1901978644108162/
+- *(quiet)* Meta - Audio Electrical Engineer  
+  https://www.metacareers.com/profile/job_details/1831885231359058/
+- *(quiet)* Meta - Director, Business Lead - Marketing  
+  https://www.metacareers.com/profile/job_details/28967275999641634/
+- *(quiet)* Meta - AI Engineer, Specialist - VR  
+  https://www.metacareers.com/profile/job_details/2561029071051223/
+- *(quiet)* Meta - Supply Chain AI Capability Architect  
+  https://www.metacareers.com/profile/job_details/2288273072022241/
+- *(quiet)* Meta - Contracts Manager, Media  
+  https://www.metacareers.com/profile/job_details/1323018429937708/
+- *(quiet)* Meta - Campus Construction Manager  
+  https://www.metacareers.com/profile/job_details/1499804578737693/
+- *(quiet)* Meta - Infrastructure Data Center Security Engineer  
+  https://www.metacareers.com/profile/job_details/1694208765584484/
+- *(quiet)* Meta - Embodied AI Intern, Advanced Manufacturing (Reality Labs)  
+  https://www.metacareers.com/profile/job_details/1788979895518004/
+- *(quiet)* Meta - Machine Learning Engineer (Technical Leadership), Central Growth  
+  https://www.metacareers.com/profile/job_details/3110395009313927/
+- *(quiet)* Meta - Business Operations, Infrastructure Technology  
+  https://www.metacareers.com/profile/job_details/1181252721301212/
+- *(quiet)* Meta - Strategic Sourcing Manager, Intern  
+  https://www.metacareers.com/profile/job_details/1699320848212537/
+- *(quiet)* Meta - Customer Engagement Lead, Enterprise Platform  
+  https://www.metacareers.com/profile/job_details/1477130880517987/
+- *(quiet)* Meta - Machine Learning Engineer, Technical Leadership  
+  https://www.metacareers.com/profile/job_details/1074744035395074/
+- *(quiet)* Meta - Global Supply Manager - Mechanical and Modular Infrastructure  
+  https://www.metacareers.com/profile/job_details/1955323192103510/
+- *(quiet)* Meta - Treasury Manager, Banking Operating Model and Enablement  
+  https://www.metacareers.com/profile/job_details/2029673357682776/
+- *(quiet)* Meta - Full Stack Engineer (Technical Leadership), Product Risk &amp; Compliance  
+  https://www.metacareers.com/profile/job_details/1952294135925795/
+- *(quiet)* Meta - Backend Engineer (Technical Leadership), Product Risk &amp; Compliance  
+  https://www.metacareers.com/profile/job_details/1660626432208006/
+- *(quiet)* Meta - Product Manager, Enterprise Solutions  
+  https://www.metacareers.com/profile/job_details/1437968104989876/
