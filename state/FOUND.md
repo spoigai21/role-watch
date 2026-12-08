@@ -3478,3 +3478,14 @@
   https://www.metacareers.com/profile/job_details/1660626432208006/
 - *(quiet)* Meta - Product Manager, Enterprise Solutions  
   https://www.metacareers.com/profile/job_details/1437968104989876/
+
+## 2026-12-08 14:51
+
+- *(quiet)* Netflix - Counsel, Corporate Legal - APAC  
+  https://explore.jobs.netflix.net/careers/job/790319945535
+- *(quiet)* Meta - Finance and Business Operations Manager, Facebook  
+  https://www.metacareers.com/profile/job_details/1132544213106113/
+- *(quiet)* Meta - Program Manager, Workforce Planning and Budget Management  
+  https://www.metacareers.com/profile/job_details/1143322661654500/
+- *(quiet)* Meta - Security Engineer, Nation State  
+  https://www.metacareers.com/profile/job_details/4891941864352534/
