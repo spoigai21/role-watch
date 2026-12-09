@@ -3489,3 +3489,56 @@
   https://www.metacareers.com/profile/job_details/1143322661654500/
 - *(quiet)* Meta - Security Engineer, Nation State  
   https://www.metacareers.com/profile/job_details/4891941864352534/
+
+## 2026-12-09 01:01
+
+- *(quiet)* Netflix - Machine Learning Software Engineer, L4 - GenAI Engineering, AI Strategy and Innovation  
+  https://explore.jobs.netflix.net/careers/job/790319953523
+- *(quiet)* Netflix - Technical Program Manager 6 - Commerce Engineering  
+  https://explore.jobs.netflix.net/careers/job/790319955827
+- *(quiet)* Netflix - Conversational AI Solutions Architect  
+  https://explore.jobs.netflix.net/careers/job/790319953522
+- *(quiet)* Netflix - Media Systems Engineer  
+  https://explore.jobs.netflix.net/careers/job/790319898872
+- *(quiet)* Netflix - Sr Sales Partner (France)  
+  https://explore.jobs.netflix.net/careers/job/790319845631
+- *(quiet)* Netflix - Software Engineer 5 - Ads Signals & Targeting  
+  https://explore.jobs.netflix.net/careers/job/790319856035
+- *(quiet)* Meta - Senior Production Systems Engineer  
+  https://www.metacareers.com/profile/job_details/1196868116535228/
+- *(quiet)* Meta - Software Engineering Manager, Wearables  
+  https://www.metacareers.com/profile/job_details/1452913416210120/
+- *(quiet)* Meta - Business Operations Manager, Instagram   
+  https://www.metacareers.com/profile/job_details/1531091815594031/
+- *(quiet)* Meta - Business Engineer  
+  https://www.metacareers.com/profile/job_details/1691225409454815/
+- *(quiet)* Meta - Group Manager, Technical Program Manager - HW Systems  
+  https://www.metacareers.com/profile/job_details/1619928619723577/
+- *(quiet)* Meta - Systems Integration Engineer  
+  https://www.metacareers.com/profile/job_details/1809126763885595/
+- *(quiet)* Meta - Fulfillment Operations Program Manager  
+  https://www.metacareers.com/profile/job_details/1511464824381052/
+- *(quiet)* Meta - Software Engineer, AI Research Infrastructure, FAIR  
+  https://www.metacareers.com/profile/job_details/29546903104918834/
+- *(quiet)* Meta - Technical Supply Chain Specialist, Source-To-Pay  
+  https://www.metacareers.com/profile/job_details/2755042234955129/
+- *(quiet)* Meta - Research Scientist Intern, Exocentric-to-Egocentric Video Generation (PhD)  
+  https://www.metacareers.com/profile/job_details/1700962954937243/
+- *(quiet)* Meta - Research Scientist Intern, Soft Materials for Robotic Skins and Wearables (PhD)  
+  https://www.metacareers.com/profile/job_details/1881544286327829/
+- *(quiet)* Meta - Research Scientist, Machine Learning for Wearables  
+  https://www.metacareers.com/profile/job_details/1716372963526911/
+- *(quiet)* Meta - Creative Lead, Infrastructure &amp; Brand Storytelling &#x2014; Content Studio  
+  https://www.metacareers.com/profile/job_details/2723205918097778/
+- *(quiet)* Meta - Product Marketing Manager  
+  https://www.metacareers.com/profile/job_details/1099441729787962/
+- *(quiet)* Meta - PLM- Engineering Product Configuration Manager  
+  https://www.metacareers.com/profile/job_details/1030797856047613/
+- *(quiet)* Meta - Deployment Strategy Lead  
+  https://www.metacareers.com/profile/job_details/2106799023331093/
+- *(quiet)* Meta - AI Research Scientist, Robotics - Loco-Manipulation  
+  https://www.metacareers.com/profile/job_details/1683780993156127/
+- *(quiet)* Meta - Research Scientist Intern, Eye Tracking and Health (PhD)  
+  https://www.metacareers.com/profile/job_details/2406739783423460/
+- *(quiet)* Meta - Software Engineer, Machine Learning - Ads Infra and Ranking  
+  https://www.metacareers.com/profile/job_details/1700220538324513/
