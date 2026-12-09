@@ -3542,3 +3542,32 @@
   https://www.metacareers.com/profile/job_details/2406739783423460/
 - *(quiet)* Meta - Software Engineer, Machine Learning - Ads Infra and Ranking  
   https://www.metacareers.com/profile/job_details/1700220538324513/
+
+## 2026-12-09 12:34
+
+- *(quiet)* Netflix - Manager, Ad Sales - Australia  
+  https://explore.jobs.netflix.net/careers/job/790319956131
+- *(quiet)* Netflix - Ads Sales Partner - Australia  
+  https://explore.jobs.netflix.net/careers/job/790319956132
+- *(quiet)* Netflix - Senior Manager, Consumer Insights - APAC  
+  https://explore.jobs.netflix.net/careers/job/790319964885
+- *(quiet)* Netflix - Senior Software Engineer 5 - Change Systems  
+  https://explore.jobs.netflix.net/careers/job/790319967865
+- *(quiet)* Netflix - Senior Ads Sales Partner - Australia  
+  https://explore.jobs.netflix.net/careers/job/790319956083
+- *(quiet)* Meta - Account Executive, Model AI API (EMEA)  
+  https://www.metacareers.com/profile/job_details/1174484095113472/
+- *(quiet)* Meta - Account Executive, Model AI API (EMEA)  
+  https://www.metacareers.com/profile/job_details/1946423456740549/
+- *(quiet)* Meta - Infrastructure Engineer, Automation and Tooling, Fullstack  
+  https://www.metacareers.com/profile/job_details/1882399286275484/
+- *(quiet)* Meta - Account Executive, Model AI API (India)  
+  https://www.metacareers.com/profile/job_details/1178310748017840/
+- *(quiet)* Meta - Account Executive, Model AI API (Singapore)  
+  https://www.metacareers.com/profile/job_details/2474851166589353/
+- *(quiet)* Meta - Manager, Strategy &amp; Operations  
+  https://www.metacareers.com/profile/job_details/1719259303252918/
+- *(quiet)* Meta - Software Engineer (Systems)  
+  https://www.metacareers.com/profile/job_details/1550711770416670/
+- *(quiet)* Meta - Revenue Controllership Manager  
+  https://www.metacareers.com/profile/job_details/1427299365855048/
