@@ -3662,3 +3662,30 @@
   https://www.metacareers.com/profile/job_details/1829929074889968/
 - *(quiet)* Meta - AI Research Scientist  
   https://www.metacareers.com/profile/job_details/1741278383653950/
+
+## 2026-12-10 18:49
+
+- *(quiet)* Netflix - Manager, Marketing FP&A - EMEA  
+  https://explore.jobs.netflix.net/careers/job/790320000810
+- *(quiet)* Netflix - Engineering Manager - Telemetry and Data Infrastructure  
+  https://explore.jobs.netflix.net/careers/job/790320005409
+- *(quiet)* Meta - Strategy &amp; Operations, Capacity Ecosystems  
+  https://www.metacareers.com/profile/job_details/1821640745640199/
+- *(quiet)* Meta - QA Engineering Lead, Product Quality Assurance  
+  https://www.metacareers.com/profile/job_details/1873922377063043/
+- *(quiet)* Meta - Finance Manager, Infrastructure Finance Consolidation &amp; Reporting  
+  https://www.metacareers.com/profile/job_details/2946839512341143/
+- *(quiet)* Meta - Connectivity Engineer - Edge &amp; Network Services (ENS) | Ing&#xe9;nieur en connectivit&#xe9;, services de p&#xe9;riph&#xe9;rie et de r&#xe9;seau  
+  https://www.metacareers.com/profile/job_details/1441954677358266/
+- *(quiet)* Meta - ASIC Engineer, Physical Design  
+  https://www.metacareers.com/profile/job_details/1922221991934275/
+- *(quiet)* Meta - FORCE Program Manager  
+  https://www.metacareers.com/profile/job_details/1987182942659790/
+- *(quiet)* Meta - FORCE Program Manager  
+  https://www.metacareers.com/profile/job_details/2777534669351461/
+- *(quiet)* Meta - FORCE Program Manager  
+  https://www.metacareers.com/profile/job_details/1592438412650175/
+- *(quiet)* Meta - AI/HPC Systems Performance Engineer  
+  https://www.metacareers.com/profile/job_details/1842784793609993/
+- *(quiet)* Meta - Group Technical Program Manager, Core Ads Growth  
+  https://www.metacareers.com/profile/job_details/1542665797915073/
