@@ -3571,3 +3571,94 @@
   https://www.metacareers.com/profile/job_details/1550711770416670/
 - *(quiet)* Meta - Revenue Controllership Manager  
   https://www.metacareers.com/profile/job_details/1427299365855048/
+
+## 2026-12-10 03:32
+
+- *(quiet)* Netflix - Machine Learning Engineer 5 - Content Enterprise  
+  https://explore.jobs.netflix.net/careers/job/790319955593
+- *(quiet)* Netflix - Sales Partner (DE)  
+  https://explore.jobs.netflix.net/careers/job/790319977642
+- *(quiet)* Netflix - Sr. Sales Partner (DE)  
+  https://explore.jobs.netflix.net/careers/job/790319977653
+- *(quiet)* Netflix - Integration Engineer 5 - Ads Engineering  
+  https://explore.jobs.netflix.net/careers/job/790319981352
+- *(quiet)* Meta - Data Scientist  
+  https://www.metacareers.com/profile/job_details/1922657572055462/
+- *(quiet)* Meta - Executive Support Engineer  
+  https://www.metacareers.com/profile/job_details/1672363744582202/
+- *(quiet)* Meta - Optical Engineer  
+  https://www.metacareers.com/profile/job_details/1140741035136616/
+- *(quiet)* Meta - Software Engineer, Product  
+  https://www.metacareers.com/profile/job_details/2060837558185979/
+- *(quiet)* Meta - Account Manager, Nordics  
+  https://www.metacareers.com/profile/job_details/1886061252565030/
+- *(quiet)* Meta - QA Engineering Lead  
+  https://www.metacareers.com/profile/job_details/3649689908539558/
+- *(quiet)* Meta - Software Engineer, Product  
+  https://www.metacareers.com/profile/job_details/1060447956577073/
+- *(quiet)* Meta - Software Engineer, HW/SW Co-Design  
+  https://www.metacareers.com/profile/job_details/1655894659644493/
+- *(quiet)* Meta - Research Scientist  
+  https://www.metacareers.com/profile/job_details/2816231525443454/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1226263417244539/
+- *(quiet)* Meta - Research Scientist  
+  https://www.metacareers.com/profile/job_details/1196751596216003/
+- *(quiet)* Meta - Associate General Counsel, Labor &amp; Employment  
+  https://www.metacareers.com/profile/job_details/2200522163875209/
+- *(quiet)* Meta - Associate General Counsel, Product  
+  https://www.metacareers.com/profile/job_details/1112322581632595/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1627961801942426/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1739692527281201/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/2075289099738198/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1062146936728112/
+- *(quiet)* Meta - Technical Program Manager  
+  https://www.metacareers.com/profile/job_details/1121061487198475/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/2113722309536553/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/1411980221041400/
+- *(quiet)* Meta - Brand Marketing Manager, Company Marketing  
+  https://www.metacareers.com/profile/job_details/1632939188029240/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1039731265354191/
+- *(quiet)* Meta - Data Engineering Manager, Analytics  
+  https://www.metacareers.com/profile/job_details/1755220638866949/
+- *(quiet)* Meta - Tax Operations Manager  
+  https://www.metacareers.com/profile/job_details/2136680136956017/
+- *(quiet)* Meta - Technical Program Manager  
+  https://www.metacareers.com/profile/job_details/1127086486994834/
+- *(quiet)* Meta - Applied Research Scientist  
+  https://www.metacareers.com/profile/job_details/4368390950043825/
+- *(quiet)* Meta - Software Engineer (Technical Leadership), Data Analytics Tooling &amp; Agents   
+  https://www.metacareers.com/profile/job_details/1644604193544137/
+- *(quiet)* Meta - Business Operations Manager &#x2013; Ads  
+  https://www.metacareers.com/profile/job_details/1544580087688952/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/2206568484071710/
+- *(quiet)* Meta - Data Engineer, GMS  
+  https://www.metacareers.com/profile/job_details/1382090627422907/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1109736028124254/
+- *(quiet)* Meta - Hardware Systems Engineer, Silicon  
+  https://www.metacareers.com/profile/job_details/2144356669514140/
+- *(quiet)* Meta - Production Engineer  
+  https://www.metacareers.com/profile/job_details/1141885005435944/
+- *(quiet)* Meta - Data Scientist  
+  https://www.metacareers.com/profile/job_details/2380332142707958/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1147556521353379/
+- *(quiet)* Meta - Data Scientist, Product  
+  https://www.metacareers.com/profile/job_details/2153596448702781/
+- *(quiet)* Meta - Software Engineer, Android  
+  https://www.metacareers.com/profile/job_details/1773988763858457/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/29401746019436593/
+- *(quiet)* Meta - Research Scientist  
+  https://www.metacareers.com/profile/job_details/1829929074889968/
+- *(quiet)* Meta - AI Research Scientist  
+  https://www.metacareers.com/profile/job_details/1741278383653950/
