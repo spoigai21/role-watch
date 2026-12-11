@@ -3689,3 +3689,34 @@
   https://www.metacareers.com/profile/job_details/1842784793609993/
 - *(quiet)* Meta - Group Technical Program Manager, Core Ads Growth  
   https://www.metacareers.com/profile/job_details/1542665797915073/
+
+## 2026-12-11 09:27
+
+- *(quiet)* Netflix - Manager, Photo & AV Studio - India  
+  https://explore.jobs.netflix.net/careers/job/790320013406
+- *(quiet)* Netflix - Payroll Specialist - EMEA (FTC)  
+  https://explore.jobs.netflix.net/careers/job/790320016826
+- *(quiet)* Netflix - Client Sales Partner  
+  https://explore.jobs.netflix.net/careers/job/790320009778
+- *(quiet)* Netflix - Senior Client Sales Partner  
+  https://explore.jobs.netflix.net/careers/job/790320009803
+- *(quiet)* Meta - Production Network Engineer  
+  https://www.metacareers.com/profile/job_details/3199457596917134/
+- *(quiet)* Meta - Product Designer  
+  https://www.metacareers.com/profile/job_details/1708782727302272/
+- *(quiet)* Meta - Software Engineer, Systems ML Engineering  
+  https://www.metacareers.com/profile/job_details/1473617350937591/
+- *(quiet)* Meta - Strategic Partner Manager, Monetization Partnerships  
+  https://www.metacareers.com/profile/job_details/2898413453864957/
+- *(quiet)* Meta - Strategic Partnership Manager, Monetization Partnerships  
+  https://www.metacareers.com/profile/job_details/1721861509636804/
+- *(quiet)* Meta - Sanctions Financial Intelligence Unit Investigator  
+  https://www.metacareers.com/profile/job_details/906465129195189/
+- *(quiet)* Meta - Associate General Counsel, Licensing &amp; Open Source  
+  https://www.metacareers.com/profile/job_details/904464142723255/
+- *(quiet)* Meta - Security Policy Manager, Signal Sharing  
+  https://www.metacareers.com/profile/job_details/1887496262702875/
+- *(quiet)* Meta - Privacy Security Engineer, Privacy &amp; Data Protection - Applied AI  
+  https://www.metacareers.com/profile/job_details/1656295632646945/
+- *(quiet)* Meta - Research Scientist Intern, Actuation Materials &amp; Devices (PhD)  
+  https://www.metacareers.com/profile/job_details/1510227117690776/
