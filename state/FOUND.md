@@ -3763,3 +3763,8 @@
   https://www.metacareers.com/profile/job_details/1494988839238671/
 - *(quiet)* Meta - Applied Research Scientist, Applied AI  
   https://www.metacareers.com/profile/job_details/1160926939987876/
+
+## 2026-12-12 17:21
+
+- *(quiet)* Meta - Media Planning Manager  
+  https://www.metacareers.com/profile/job_details/1381944923918664/
