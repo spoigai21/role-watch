@@ -3720,3 +3720,46 @@
   https://www.metacareers.com/profile/job_details/1656295632646945/
 - *(quiet)* Meta - Research Scientist Intern, Actuation Materials &amp; Devices (PhD)  
   https://www.metacareers.com/profile/job_details/1510227117690776/
+
+## 2026-12-12 02:42
+
+- *(quiet)* Netflix - Executive Assistant, Enterprise Security  
+  https://explore.jobs.netflix.net/careers/job/790320034283
+- *(quiet)* Netflix - Counsel, Business & Legal Affairs - UK Scripted Series  
+  https://explore.jobs.netflix.net/careers/job/790319453246
+- *(quiet)* Netflix - Sr. Account Manager (US - FLEX)  
+  https://explore.jobs.netflix.net/careers/job/790320031797
+- *(quiet)* Meta - Public Policy Director, External Affairs  
+  https://www.metacareers.com/profile/job_details/1706405131066667/
+- *(quiet)* Meta - Public Policy Director, External Affairs  
+  https://www.metacareers.com/profile/job_details/2576057236250217/
+- *(quiet)* Meta - Production Systems Engineer, Fleet Strategy  
+  https://www.metacareers.com/profile/job_details/2668611683609916/
+- *(quiet)* Meta - Strategic Planning and Operations Manager, Business Marketing  
+  https://www.metacareers.com/profile/job_details/1021010247004920/
+- *(quiet)* Meta - Product Cost Engineer  
+  https://www.metacareers.com/profile/job_details/1182422647651082/
+- *(quiet)* Meta - Technical Lead, Camera IQ Assessment and Design  
+  https://www.metacareers.com/profile/job_details/29811710358446802/
+- *(quiet)* Meta - Technology Program Manager  
+  https://www.metacareers.com/profile/job_details/3023711567973750/
+- *(quiet)* Meta - Operations Program Manager, Consumer Electronics  
+  https://www.metacareers.com/profile/job_details/2775606732876692/
+- *(quiet)* Meta - Finance Program Director  
+  https://www.metacareers.com/profile/job_details/1118179174549006/
+- *(quiet)* Meta - APAC Public Policy Manager, Integrity  
+  https://www.metacareers.com/profile/job_details/1171685372119910/
+- *(quiet)* Meta - Enterprise Program Manager, Service Systems &amp; Experience Strategy  
+  https://www.metacareers.com/profile/job_details/1157789470284220/
+- *(quiet)* Meta - Generator Subject Matter Expert, Data Center Operations  
+  https://www.metacareers.com/profile/job_details/1128180916721141/
+- *(quiet)* Meta - Data Science Manager, Core Ads Growth  
+  https://www.metacareers.com/profile/job_details/2079843306024512/
+- *(quiet)* Meta - Software Engineer, Ads Capacity Management (Technical Leadership)  
+  https://www.metacareers.com/profile/job_details/1186801060360569/
+- *(quiet)* Meta - Research Scientist Intern, Machine Perception for Input and Interaction (PhD)  
+  https://www.metacareers.com/profile/job_details/1129574636745960/
+- *(quiet)* Meta - Integrated Marketing Manager, EMEA  
+  https://www.metacareers.com/profile/job_details/1494988839238671/
+- *(quiet)* Meta - Applied Research Scientist, Applied AI  
+  https://www.metacareers.com/profile/job_details/1160926939987876/
