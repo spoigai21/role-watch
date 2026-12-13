@@ -3768,3 +3768,8 @@
 
 - *(quiet)* Meta - Media Planning Manager  
   https://www.metacareers.com/profile/job_details/1381944923918664/
+
+## 2026-12-13 22:27
+
+- *(quiet)* Meta - HR Business Partner  
+  https://www.metacareers.com/profile/job_details/1726750962115920/
