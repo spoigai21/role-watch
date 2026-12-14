@@ -3773,3 +3773,8 @@
 
 - *(quiet)* Meta - HR Business Partner  
   https://www.metacareers.com/profile/job_details/1726750962115920/
+
+## 2026-12-14 10:06
+
+- *(quiet)* Netflix - Team Lead, Talent Coordination (APAC & EMEA)  
+  https://explore.jobs.netflix.net/careers/job/790320052459
