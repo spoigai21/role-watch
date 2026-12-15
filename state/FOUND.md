@@ -3778,3 +3778,100 @@
 
 - *(quiet)* Netflix - Team Lead, Talent Coordination (APAC & EMEA)  
   https://explore.jobs.netflix.net/careers/job/790320052459
+
+## 2026-12-15 07:33
+
+- *(quiet)* Netflix - Director, Technology Audit  
+  https://explore.jobs.netflix.net/careers/job/790320067575
+- *(quiet)* Netflix - Lead Game Producer, Party & Puzzle Games  
+  https://explore.jobs.netflix.net/careers/job/790320072049
+- *(quiet)* Netflix - Engineering Manager - Content Understanding Foundations  
+  https://explore.jobs.netflix.net/careers/job/790320072051
+- *(quiet)* Netflix - Manager, Personalization & Merchandising Science  
+  https://explore.jobs.netflix.net/careers/job/790320074572
+- *(quiet)* Netflix - Manager, Title Management, Brand Partnerships - Film  
+  https://explore.jobs.netflix.net/careers/job/790320033056
+- *(quiet)* Netflix - Engineering Manager - Consumer Authorization  
+  https://explore.jobs.netflix.net/careers/job/790320009999
+- *(quiet)* Netflix - Principal Software Engineer (L7) -  Member Experience Core Systems  
+  https://explore.jobs.netflix.net/careers/job/790319953001
+- *(quiet)* Meta - Director, Technical Accounting and Policy  
+  https://www.metacareers.com/profile/job_details/1932997321470373/
+- *(quiet)* Meta - Data Engineer, Analytics (Technical Leadership)  
+  https://www.metacareers.com/profile/job_details/1694966582322720/
+- *(quiet)* Meta - ASIC Engineer, Frontend Implementation RDC/CDC  
+  https://www.metacareers.com/profile/job_details/2279496732593803/
+- *(quiet)* Meta - Computer Vision Engineer  
+  https://www.metacareers.com/profile/job_details/1356378436583144/
+- *(quiet)* Meta - Software Engineer, Product  
+  https://www.metacareers.com/profile/job_details/964072439510184/
+- *(quiet)* Meta - Research Scientist  
+  https://www.metacareers.com/profile/job_details/1759122348532861/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1120246580831156/
+- *(quiet)* Meta - Software Engineer - Machine Learning  
+  https://www.metacareers.com/profile/job_details/1619310463194108/
+- *(quiet)* Meta - Business Support Engineer   
+  https://www.metacareers.com/profile/job_details/2295101871223305/
+- *(quiet)* Meta - Area Contract Manager, Atlantic  
+  https://www.metacareers.com/profile/job_details/1133946719401422/
+- *(quiet)* Meta - Software Engineer, Product  
+  https://www.metacareers.com/profile/job_details/1336334539566931/
+- *(quiet)* Meta - Product Marketing Manager, Subscriptions  
+  https://www.metacareers.com/profile/job_details/2955418764833759/
+- *(quiet)* Meta - Software Engineer (Systems)  
+  https://www.metacareers.com/profile/job_details/944627678134503/
+- *(quiet)* Meta - Software Engineer (Systems)  
+  https://www.metacareers.com/profile/job_details/2154626415429881/
+- *(quiet)* Meta - Software Development Test Engineer  
+  https://www.metacareers.com/profile/job_details/1592359289294367/
+- *(quiet)* Meta - Partnerships Director, Systems Integrators  
+  https://www.metacareers.com/profile/job_details/1726856978909197/
+- *(quiet)* Meta - Director, Cloud Partnerships Lead  
+  https://www.metacareers.com/profile/job_details/40169212642721848/
+- *(quiet)* Meta - Global Director, Cloud &amp; Inference Partnerships   
+  https://www.metacareers.com/profile/job_details/1690437809449371/
+- *(quiet)* Meta - Global Director, ISV &amp; Developer Partnerships  
+  https://www.metacareers.com/profile/job_details/1454356906866762/
+- *(quiet)* Meta - Director, Partner Success  
+  https://www.metacareers.com/profile/job_details/1854498562466510/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/1391579109078509/
+- *(quiet)* Meta - Software Engineer, Product  
+  https://www.metacareers.com/profile/job_details/1836406051056723/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/2279831909459993/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/4306076489609814/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1109410704852884/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1391737762386085/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1726922768424430/
+- *(quiet)* Meta - Software Engineer, Android  
+  https://www.metacareers.com/profile/job_details/1812755293205458/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1078555431621233/
+- *(quiet)* Meta - Design Verification Engineer  
+  https://www.metacareers.com/profile/job_details/1506071248013060/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1074024352049491/
+- *(quiet)* Meta - Public Policy Lead, Network Connectivity  
+  https://www.metacareers.com/profile/job_details/1122082770706794/
+- *(quiet)* Meta - Public Policy Director, Security  
+  https://www.metacareers.com/profile/job_details/982011008101425/
+- *(quiet)* Meta - Client Solutions Manager  
+  https://www.metacareers.com/profile/job_details/1352601486947556/
+- *(quiet)* Meta - Program Manager, New Ads GTM  
+  https://www.metacareers.com/profile/job_details/1656310372643620/
+- *(quiet)* Meta - Director Global Physical Security Operations  
+  https://www.metacareers.com/profile/job_details/2263596557523352/
+- *(quiet)* Meta - Software Engineer, iOS - Standalone Apps  
+  https://www.metacareers.com/profile/job_details/1825938675214521/
+- *(quiet)* Meta - Product Manager, Integrity Measurement  
+  https://www.metacareers.com/profile/job_details/1530715152248539/
+- *(quiet)* Meta - Program Manager, Demand Management  
+  https://www.metacareers.com/profile/job_details/4920459221515701/
+- *(quiet)* Meta - Security Engineering Manager,  High Risk Harms  
+  https://www.metacareers.com/profile/job_details/1894991838361417/
