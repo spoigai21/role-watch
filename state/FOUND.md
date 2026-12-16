@@ -3875,3 +3875,98 @@
   https://www.metacareers.com/profile/job_details/4920459221515701/
 - *(quiet)* Meta - Security Engineering Manager,  High Risk Harms  
   https://www.metacareers.com/profile/job_details/1894991838361417/
+
+## 2026-12-16 03:06
+
+- *(quiet)* Netflix - Counsel, Commerce Legal - Korea  
+  https://explore.jobs.netflix.net/careers/job/790320075095
+- *(quiet)* Netflix - Specialist, Marketplace Engagement - Ads Marketing  
+  https://explore.jobs.netflix.net/careers/job/790320091367
+- *(quiet)* Netflix - Senior Content Accountant, LATAM  
+  https://explore.jobs.netflix.net/careers/job/790320111132
+- *(quiet)* Netflix - Creative Tech Researcher 5  
+  https://explore.jobs.netflix.net/careers/job/790319953147
+- *(quiet)* Netflix - Sales Operations Manager, US Mid-Market  
+  https://explore.jobs.netflix.net/careers/job/790320070401
+- *(quiet)* Netflix - Director, Ad Sales (US - Publicis & Havas)  
+  https://explore.jobs.netflix.net/careers/job/790320072613
+- *(quiet)* Meta - Software Engineer, Product  
+  https://www.metacareers.com/profile/job_details/1513917620622763/
+- *(quiet)* Meta - Product Designer, Design Systems  
+  https://www.metacareers.com/profile/job_details/1019587750697118/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1155263317248978/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/931355703118349/
+- *(quiet)* Meta - Executive Administrative Partner, Admin Coverage  
+  https://www.metacareers.com/profile/job_details/1919992079160106/
+- *(quiet)* Meta - Research Scientist  
+  https://www.metacareers.com/profile/job_details/2233391874108263/
+- *(quiet)* Meta - Production Engineer  
+  https://www.metacareers.com/profile/job_details/987021634424487/
+- *(quiet)* Meta - Senior Software Engineer  
+  https://www.metacareers.com/profile/job_details/1798744768209840/
+- *(quiet)* Meta - Sr. Software Engineer, Ads Measurement  
+  https://www.metacareers.com/profile/job_details/2104757860111699/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/2590816078008008/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1716085273021955/
+- *(quiet)* Meta - Executive Support Engineer  
+  https://www.metacareers.com/profile/job_details/1061832823523863/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1112603071314216/
+- *(quiet)* Meta - Data Engineer, Analytics  
+  https://www.metacareers.com/profile/job_details/2657619158074216/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/2182266976043602/
+- *(quiet)* Meta - Infrastructure Materials Manager  
+  https://www.metacareers.com/profile/job_details/2681348678993026/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/2639983996421681/
+- *(quiet)* Meta - Software Engineer, Product  
+  https://www.metacareers.com/profile/job_details/4696318910587452/
+- *(quiet)* Meta - Software Engineer (Product)  
+  https://www.metacareers.com/profile/job_details/1412629094407475/
+- *(quiet)* Meta - Environmental, Health &amp; Safety Lead  
+  https://www.metacareers.com/profile/job_details/29886903544332852/
+- *(quiet)* Meta - Research Intern, Machine Perception for Input and Interaction (PhD)  
+  https://www.metacareers.com/profile/job_details/2621256928341063/
+- *(quiet)* Meta - Software Engineer, Voice Synthesis  
+  https://www.metacareers.com/profile/job_details/1892788948394862/
+- *(quiet)* Meta - Lead Counsel, Cybersecurity Law  
+  https://www.metacareers.com/profile/job_details/1228846816759577/
+- *(quiet)* Meta - Enablement Operations Lead, Vendor Operations  
+  https://www.metacareers.com/profile/job_details/1820207972607262/
+- *(quiet)* Meta - Business Engineer  
+  https://www.metacareers.com/profile/job_details/1027001140424022/
+- *(quiet)* Meta - Public Policy Manager, External Affairs  
+  https://www.metacareers.com/profile/job_details/2215187919424149/
+- *(quiet)* Meta - Area Contract Manager, Leased Data Center Portfolio  
+  https://www.metacareers.com/profile/job_details/1800562137670782/
+- *(quiet)* Meta - Research Scientist Intern, Flexible and Stretchable Electronics (PhD)  
+  https://www.metacareers.com/profile/job_details/1455976896722903/
+- *(quiet)* Meta - Optical Engineering Intern &#x2014; Display Systems Engineering, Reality Labs  
+  https://www.metacareers.com/profile/job_details/1468763265366666/
+- *(quiet)* Meta - Revenue Accounting Manager  
+  https://www.metacareers.com/profile/job_details/983457374379126/
+- *(quiet)* Meta - Enterprise and Business Support Engineering (BSE)  
+  https://www.metacareers.com/profile/job_details/1438513018018212/
+- *(quiet)* Meta - Research Science Intern - Optimization and ML  
+  https://www.metacareers.com/profile/job_details/1209043004893414/
+- *(quiet)* Meta - Data Engineer, Analytics  
+  https://www.metacareers.com/profile/job_details/2356838165115744/
+- *(quiet)* Meta - ASIC Engineer, AMS High Speed PHYs  
+  https://www.metacareers.com/profile/job_details/1909148776743090/
+- *(quiet)* Meta - Backend Software Engineer (Technical Leadership), Applied AI  
+  https://www.metacareers.com/profile/job_details/3752838624853950/
+- *(quiet)* Meta - Software Engineer, Multimedia &amp; Multimodal AI  
+  https://www.metacareers.com/profile/job_details/2675369806256575/
+- *(quiet)* Meta - Optical Engineering Intern (PhD), AR Display Engines  
+  https://www.metacareers.com/profile/job_details/3579602805553049/
+- *(quiet)* Meta - Research Scientist Intern, Physical Foundational Model (PhD)  
+  https://www.metacareers.com/profile/job_details/2220426085498247/
+- *(quiet)* Meta - Research Intern, Optical and Display Systems Research (PhD)  
+  https://www.metacareers.com/profile/job_details/1198735375923955/
+- *(quiet)* Meta - Enterprise Marketing Manager  
+  https://www.metacareers.com/profile/job_details/1717713506367848/
