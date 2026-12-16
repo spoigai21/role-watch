@@ -3977,3 +3977,58 @@
   https://www.metacareers.com/profile/job_details/2234213677445377/
 - *(quiet)* Meta - Postdoctoral Researcher - FAIR  
   https://www.metacareers.com/profile/job_details/2587813805031375/
+
+## 2026-12-16 22:11
+
+- *(quiet)* Netflix - Modeling Technical Lead - Netflix Animation Studios  
+  https://explore.jobs.netflix.net/careers/job/790320138448
+- *(quiet)* Netflix - Senior Engineering Manager - Open Connect Foundation Infrastructure & Security  
+  https://explore.jobs.netflix.net/careers/job/790320138918
+- *(quiet)* Netflix - Security Software Engineer 5 - Platform Security  
+  https://explore.jobs.netflix.net/careers/job/790320034868
+- *(quiet)* Meta - Full Stack Engineer (Technical Leadership), Instagram  
+  https://www.metacareers.com/profile/job_details/1505410424873243/
+- *(quiet)* Meta - Data Center Campus Facility Manager  
+  https://www.metacareers.com/profile/job_details/1374944864644668/
+- *(quiet)* Meta - ASIC Design Engineer  
+  https://www.metacareers.com/profile/job_details/3031316750552440/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1575742013956905/
+- *(quiet)* Meta - Software Engineer (Systems)  
+  https://www.metacareers.com/profile/job_details/2708206756295104/
+- *(quiet)* Meta - Enterprise Systems Engineer  
+  https://www.metacareers.com/profile/job_details/29794806430135909/
+- *(quiet)* Meta - Director, Technical Program Management &#x2014; Meta Subscriptions &amp; Paid Messaging  
+  https://www.metacareers.com/profile/job_details/4300742433556946/
+- *(quiet)* Meta - Research Engineer  
+  https://www.metacareers.com/profile/job_details/1392405056173265/
+- *(quiet)* Meta - Software Engineer, Systems - Generalist  
+  https://www.metacareers.com/profile/job_details/2196911030886112/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/3075796242772521/
+- *(quiet)* Meta - Application Manager  
+  https://www.metacareers.com/profile/job_details/1160173373062983/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1849789769345973/
+- *(quiet)* Meta - Service Strategy and Operations Lead   
+  https://www.metacareers.com/profile/job_details/1478668027795676/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1595642668679409/
+- *(quiet)* Meta - Product Designer, Design Tools  
+  https://www.metacareers.com/profile/job_details/1518844336827534/
+- *(quiet)* Meta - Product Marketing Manager, Meta Subscriptions  
+  https://www.metacareers.com/profile/job_details/1380648274069496/
+- *(quiet)* Meta - Reality Labs Accountant  
+  https://www.metacareers.com/profile/job_details/1697496568544506/
+- *(quiet)* Meta - Commercial Sourcing Manager, Custom Silicon  
+  https://www.metacareers.com/profile/job_details/1181642137575132/
+- *(quiet)* Meta - Enablement Operations Lead, SBG Vendor Operations  
+  https://www.metacareers.com/profile/job_details/1568866285073773/
+- *(quiet)* Meta - UX Researcher, Quantitative  
+  https://www.metacareers.com/profile/job_details/2699888846886727/
+- *(quiet)* Meta - Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)  
+  https://www.metacareers.com/profile/job_details/1019098644606906/
+- *(quiet)* Meta - Research Scientist, Computer Vision (PhD)  
+  https://www.metacareers.com/profile/job_details/1455343886118674/
+- *(quiet)* Meta - Software Engineer, Ads Capacity Management (Technical Leadership)  
+  https://www.metacareers.com/profile/job_details/1708516640623154/
