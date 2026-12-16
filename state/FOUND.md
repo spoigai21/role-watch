@@ -3970,3 +3970,10 @@
   https://www.metacareers.com/profile/job_details/1198735375923955/
 - *(quiet)* Meta - Enterprise Marketing Manager  
   https://www.metacareers.com/profile/job_details/1717713506367848/
+
+## 2026-12-16 14:12
+
+- *(quiet)* Meta - Research Scientist, Applied AI &#x2013; AI Specialist  
+  https://www.metacareers.com/profile/job_details/2234213677445377/
+- *(quiet)* Meta - Postdoctoral Researcher - FAIR  
+  https://www.metacareers.com/profile/job_details/2587813805031375/
