@@ -4063,3 +4063,10 @@
   https://www.metacareers.com/profile/job_details/2237395286830639/
 - *(quiet)* Meta - Software Engineering Manager, Model Space Optimization, Ads AI Infra  
   https://www.metacareers.com/profile/job_details/1709646870834088/
+
+## 2026-12-17 08:37
+
+- *(quiet)* Meta - AI/HPC Systems Performance Engineer  
+  https://www.metacareers.com/profile/job_details/1102480206144794/
+- *(quiet)* Meta - AI/HPC Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1913004339725913/
