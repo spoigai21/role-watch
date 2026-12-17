@@ -4108,3 +4108,28 @@
   https://www.metacareers.com/profile/job_details/1652003733344311/
 - *(quiet)* Meta - Lead Building Engineer  
   https://www.metacareers.com/profile/job_details/1147386151339314/
+
+## 2026-12-17 23:07
+
+- *(quiet)* Netflix - Security Engineer, Security Incident Response Team (AppSec Focused)  
+  https://explore.jobs.netflix.net/careers/job/790320174448
+- *(quiet)* Netflix - Manager, Strategy & Operations — Brand Partnerships  
+  https://explore.jobs.netflix.net/careers/job/790320175267
+- *(quiet)* Netflix - Ads Revenue Latam Business Partner  
+  https://explore.jobs.netflix.net/careers/job/790320175484
+- *(quiet)* Meta - Research Scientist - Provenance (Paris)  
+  https://www.metacareers.com/profile/job_details/1564069082225279/
+- *(quiet)* Meta - Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)  
+  https://www.metacareers.com/profile/job_details/1559676779328422/
+- *(quiet)* Meta - Executive Support Engineer  
+  https://www.metacareers.com/profile/job_details/2691921477935597/
+- *(quiet)* Meta - Client Solutions Manager, Digital Native/DTC and Beauty  
+  https://www.metacareers.com/profile/job_details/2618466118649421/
+- *(quiet)* Meta - Research Scientist  
+  https://www.metacareers.com/profile/job_details/2196901684265008/
+- *(quiet)* Meta - Product Designer, Human Interface   
+  https://www.metacareers.com/profile/job_details/1900083204337493/
+- *(quiet)* Meta - Network Engineer, Operations &amp; Support  
+  https://www.metacareers.com/profile/job_details/1625547319594475/
+- *(quiet)* Meta - Project Manager, Product Data Operations - MSL  
+  https://www.metacareers.com/profile/job_details/1848021223006437/
