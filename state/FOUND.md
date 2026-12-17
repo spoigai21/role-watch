@@ -4032,3 +4032,34 @@
   https://www.metacareers.com/profile/job_details/1455343886118674/
 - *(quiet)* Meta - Software Engineer, Ads Capacity Management (Technical Leadership)  
   https://www.metacareers.com/profile/job_details/1708516640623154/
+
+## 2026-12-17 02:21
+
+- *(quiet)* Meta - Product Design Manager, Reality Labs Trust  
+  https://www.metacareers.com/profile/job_details/1867832837892904/
+- *(quiet)* Meta - Security Engineer, Integrity investigations- Red Team  
+  https://www.metacareers.com/profile/job_details/1568520751782493/
+- *(quiet)* Meta - Security Engineer, Integrity, Intelligence and Events Investigations - Red Team  
+  https://www.metacareers.com/profile/job_details/1606503408178719/
+- *(quiet)* Meta - Counsel, Reality Labs  
+  https://www.metacareers.com/profile/job_details/1100647539653532/
+- *(quiet)* Meta - Production Engineer  
+  https://www.metacareers.com/profile/job_details/1884150872626182/
+- *(quiet)* Meta - Lead Counsel, Reality Labs (AI Games)  
+  https://www.metacareers.com/profile/job_details/1859643131946338/
+- *(quiet)* Meta - Global Logistics and Fulfillment Program Manager  
+  https://www.metacareers.com/profile/job_details/1156010767045524/
+- *(quiet)* Meta - Software Engineer - Systems  
+  https://www.metacareers.com/profile/job_details/1105677638566510/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1381403427393368/
+- *(quiet)* Meta - ASIC Engineer, Performance Architecture and Modeling (University Grad)  
+  https://www.metacareers.com/profile/job_details/1182958034123806/
+- *(quiet)* Meta - Network Engineer, Foundation &amp; Support (Edge/Backbone Infrastructure Design)  
+  https://www.metacareers.com/profile/job_details/1894922404836233/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/960296203804116/
+- *(quiet)* Meta - ASIC Engineer  
+  https://www.metacareers.com/profile/job_details/2237395286830639/
+- *(quiet)* Meta - Software Engineering Manager, Model Space Optimization, Ads AI Infra  
+  https://www.metacareers.com/profile/job_details/1709646870834088/

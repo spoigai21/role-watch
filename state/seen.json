@@ -1,5 +1,5 @@
 {
- "_meta_checked": 1797459104.139657,
+ "_meta_checked": 1797474070.391114,
  "meta:1001245402541256": {
   "title": null
  },
@@ -795,6 +795,9 @@
  "meta:1100609969057950": {
   "title": null
  },
+ "meta:1100647539653532": {
+  "title": "Counsel, Reality Labs"
+ },
  "meta:1100895608956124": {
   "title": null
  },
@@ -845,6 +848,9 @@
  },
  "meta:1105424948927978": {
   "title": "Backend Engineer, Central Integrity"
+ },
+ "meta:1105677638566510": {
+  "title": "Software Engineer - Systems"
  },
  "meta:1105729655266553": {
   "title": "Electrical Engineering Intern"
@@ -1407,6 +1413,9 @@
  "meta:1155500900226340": {
   "title": "Manager, Materials Program Management"
  },
+ "meta:1156010767045524": {
+  "title": "Global Logistics and Fulfillment Program Manager"
+ },
  "meta:1156146153818012": {
   "title": "Data Center Conceptual Cost Lead"
  },
@@ -1574,6 +1583,9 @@
  },
  "meta:1182422647651082": {
   "title": "Product Cost Engineer"
+ },
+ "meta:1182958034123806": {
+  "title": "ASIC Engineer, Performance Architecture and Modeling (University Grad)"
  },
  "meta:1186801060360569": {
   "title": "Software Engineer, Ads Capacity Management (Technical Leadership)"
@@ -2033,6 +2045,9 @@
  },
  "meta:1380974339703907": {
   "title": null
+ },
+ "meta:1381403427393368": {
+  "title": "Software Engineer"
  },
  "meta:1381734950615826": {
   "title": "Finance Manager, Global Workplace Services"
@@ -3321,6 +3336,9 @@
  "meta:1567887458172530": {
   "title": null
  },
+ "meta:1568520751782493": {
+  "title": "Security Engineer, Integrity investigations- Red Team"
+ },
  "meta:1568713484581297": {
   "title": "Product Marketing Manager, Generative AI"
  },
@@ -3548,6 +3566,9 @@
  },
  "meta:1606482134524179": {
   "title": null
+ },
+ "meta:1606503408178719": {
+  "title": "Security Engineer, Integrity, Intelligence and Events Investigations - Red Team"
  },
  "meta:1606573550460175": {
   "title": "ASIC Engineer, Formal Verification"
@@ -4241,6 +4262,9 @@
  },
  "meta:1708782727302272": {
   "title": "Product Designer"
+ },
+ "meta:1709646870834088": {
+  "title": "Software Engineering Manager, Model Space Optimization, Ads AI Infra"
  },
  "meta:1709679880753176": {
   "title": "Commercial Sourcing Manager, Network Systems &amp; Optics"
@@ -5124,6 +5148,9 @@
  "meta:1859464598822161": {
   "title": "ASIC Engineer, Implementation"
  },
+ "meta:1859643131946338": {
+  "title": "Lead Counsel, Reality Labs (AI Games)"
+ },
  "meta:1860326902051467": {
   "title": "Software Engineer, Embedded Systems Security"
  },
@@ -5156,6 +5183,9 @@
  },
  "meta:1867045580952842": {
   "title": "Account Manager, Gaming"
+ },
+ "meta:1867832837892904": {
+  "title": "Product Design Manager, Reality Labs Trust"
  },
  "meta:1870994043764817": {
   "title": "Client Solutions Manager"
@@ -5223,6 +5253,9 @@
  "meta:1883872846321140": {
   "title": "ASIC EDA Infrastructure Engineer Intern"
  },
+ "meta:1884150872626182": {
+  "title": "Production Engineer"
+ },
  "meta:1885691272599336": {
   "title": "Construction Manager, Data Center"
  },
@@ -5246,6 +5279,9 @@
  },
  "meta:1894142558234102": {
   "title": "Security Engineer, Incident Response"
+ },
+ "meta:1894922404836233": {
+  "title": "Network Engineer, Foundation &amp; Support (Edge/Backbone Infrastructure Design)"
  },
  "meta:1894991838361417": {
   "title": "Security Engineering Manager,  High Risk Harms"
@@ -6206,6 +6242,9 @@
  },
  "meta:2236841700493037": {
   "title": null
+ },
+ "meta:2237395286830639": {
+  "title": "ASIC Engineer"
  },
  "meta:2237519230439134": {
   "title": "Research Scientist Intern, Audio, Numerical Acoustics (PhD)"
@@ -8330,6 +8369,9 @@
  },
  "meta:960129209791256": {
   "title": null
+ },
+ "meta:960296203804116": {
+  "title": "Software Engineer, Systems"
  },
  "meta:960685833061247": {
   "title": null
