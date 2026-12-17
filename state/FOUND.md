@@ -4079,3 +4079,32 @@
   https://explore.jobs.netflix.net/careers/job/790320152880
 - *(quiet)* Netflix - Creative Assistant, Series, France  
   https://explore.jobs.netflix.net/careers/job/790320080685
+
+## 2026-12-17 19:48
+
+- *(quiet)* Netflix - Coordinator - VFX - India  
+  https://explore.jobs.netflix.net/careers/job/790320168421
+- *(quiet)* Netflix - Lead Game Designer - ISX  
+  https://explore.jobs.netflix.net/careers/job/790320171050
+- *(quiet)* Netflix - Principal Game Engineer - ISX  
+  https://explore.jobs.netflix.net/careers/job/790320171313
+- *(quiet)* Meta - AI Research Scientist - FAIR Multilingual Audio  
+  https://www.metacareers.com/profile/job_details/2115329859097811/
+- *(quiet)* Meta - Director, Data Center Facility Operations Business Strategy &amp; Planning  
+  https://www.metacareers.com/profile/job_details/2703179156789065/
+- *(quiet)* Meta - Security Engineering Manager, Integrity Investigations  
+  https://www.metacareers.com/profile/job_details/1038155848681240/
+- *(quiet)* Meta - Network Production Engineer - Systems  
+  https://www.metacareers.com/profile/job_details/922800770859927/
+- *(quiet)* Meta - Network Production Engineer  
+  https://www.metacareers.com/profile/job_details/1223843270332620/
+- *(quiet)* Meta - Network Production Engineer  
+  https://www.metacareers.com/profile/job_details/1151950804119089/
+- *(quiet)* Meta - Product Management Director  
+  https://www.metacareers.com/profile/job_details/1537392101611010/
+- *(quiet)* Meta - Project Manager, Political Integrity Operations   
+  https://www.metacareers.com/profile/job_details/1212783797947097/
+- *(quiet)* Meta - Network Production Engineer - Systems  
+  https://www.metacareers.com/profile/job_details/1652003733344311/
+- *(quiet)* Meta - Lead Building Engineer  
+  https://www.metacareers.com/profile/job_details/1147386151339314/
