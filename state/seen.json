@@ -1,5 +1,5 @@
 {
- "_meta_checked": 1797496628.496172,
+ "_meta_checked": 1797520854.387041,
  "meta:1001245402541256": {
   "title": null
  },
@@ -9819,6 +9819,9 @@
  "netflix:790320075095": {
   "title": "Counsel, Commerce Legal - Korea"
  },
+ "netflix:790320080685": {
+  "title": "Creative Assistant, Series, France"
+ },
  "netflix:790320091367": {
   "title": "Specialist, Marketplace Engagement - Ads Marketing"
  },
@@ -9830,5 +9833,11 @@
  },
  "netflix:790320138918": {
   "title": "Senior Engineering Manager - Open Connect Foundation Infrastructure & Security"
+ },
+ "netflix:790320152876": {
+  "title": "Asset Operations Project Manager (Japanese Speaking)"
+ },
+ "netflix:790320152880": {
+  "title": "Asset Operations Project Manager (Korean Speaking)"
  }
 }

@@ -4070,3 +4070,12 @@
   https://www.metacareers.com/profile/job_details/1102480206144794/
 - *(quiet)* Meta - AI/HPC Engineering Manager  
   https://www.metacareers.com/profile/job_details/1913004339725913/
+
+## 2026-12-17 15:20
+
+- *(quiet)* Netflix - Asset Operations Project Manager (Japanese Speaking)  
+  https://explore.jobs.netflix.net/careers/job/790320152876
+- *(quiet)* Netflix - Asset Operations Project Manager (Korean Speaking)  
+  https://explore.jobs.netflix.net/careers/job/790320152880
+- *(quiet)* Netflix - Creative Assistant, Series, France  
+  https://explore.jobs.netflix.net/careers/job/790320080685
