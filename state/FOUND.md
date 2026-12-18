@@ -4152,3 +4152,10 @@
   https://www.metacareers.com/profile/job_details/1182031294274726/
 - *(quiet)* Meta - Full Stack Engineer, Central Growth  
   https://www.metacareers.com/profile/job_details/967336483024875/
+
+## 2026-12-18 08:08
+
+- *(quiet)* Meta - Forward Deployed Engineer, Enterprise AI (Singapore)  
+  https://www.metacareers.com/profile/job_details/1141335791853416/
+- *(quiet)* Meta - Tax Operations Manager  
+  https://www.metacareers.com/profile/job_details/2107392413997738/
