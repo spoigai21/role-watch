@@ -4178,3 +4178,28 @@
   https://www.metacareers.com/profile/job_details/1141624422205525/
 - *(quiet)* Meta - Escalations Manager, Global Response Operations  
   https://www.metacareers.com/profile/job_details/1862410398245588/
+
+## 2026-12-18 19:27
+
+- *(quiet)* Netflix - Sr. Account Manager (Germany) 14 Month Contract  
+  https://explore.jobs.netflix.net/careers/job/790320194855
+- *(quiet)* Netflix - Senior Game Designer, Internal Development  
+  https://explore.jobs.netflix.net/careers/job/790320197220
+- *(quiet)* Netflix - Lead Game Producer - Mainstream, Narrative, & New Experiences  
+  https://explore.jobs.netflix.net/careers/job/790320197406
+- *(quiet)* Netflix - Lead Artist - ISX  
+  https://explore.jobs.netflix.net/careers/job/790320198150
+- *(quiet)* Netflix - Manager, Space & Occupancy  
+  https://explore.jobs.netflix.net/careers/job/790320198555
+- *(quiet)* Meta - Strategic Sourcing Manager - Production  
+  https://www.metacareers.com/profile/job_details/2457864701708968/
+- *(quiet)* Meta - Director, GTM Strategy &amp; Operations, Enterprise  
+  https://www.metacareers.com/profile/job_details/3606207859545659/
+- *(quiet)* Meta - Systems Integration Engineer  
+  https://www.metacareers.com/profile/job_details/1101189332938258/
+- *(quiet)* Meta - Research Scientist Intern, AI &amp; Compute Foundation - MTIA SW (PhD)  
+  https://www.metacareers.com/profile/job_details/2700681457060166/
+- *(quiet)* Meta - Research Scientist - Provenance (FAIR, Paris)  
+  https://www.metacareers.com/profile/job_details/1030344333459517/
+- *(quiet)* Meta - Program Manager, AI Safety Operations  
+  https://www.metacareers.com/profile/job_details/2581539778923658/
