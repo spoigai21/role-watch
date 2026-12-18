@@ -4203,3 +4203,30 @@
   https://www.metacareers.com/profile/job_details/1030344333459517/
 - *(quiet)* Meta - Program Manager, AI Safety Operations  
   https://www.metacareers.com/profile/job_details/2581539778923658/
+
+## 2026-12-18 22:58
+
+- *(quiet)* Meta - ASIC Engineer, Design Verification  
+  https://www.metacareers.com/profile/job_details/2983607128688068/
+- *(quiet)* Meta - Product Designer - Muse Charm and Human Interface  
+  https://www.metacareers.com/profile/job_details/1692282032594409/
+- *(quiet)* Meta - Software Engineer, Systems ML - AI Compilers  
+  https://www.metacareers.com/profile/job_details/2112263732733825/
+- *(quiet)* Meta - Brand Designer - Instagram  
+  https://www.metacareers.com/profile/job_details/1518856123503740/
+- *(quiet)* Meta - Software Engineer, AI Kernels &amp; Performance Optimization &#x2014; MTIA Software (Technical Leadership)  
+  https://www.metacareers.com/profile/job_details/1460936037111355/
+- *(quiet)* Meta - Associate General Counsel, Energy Regulation  
+  https://www.metacareers.com/profile/job_details/1193291693145257/
+- *(quiet)* Meta - Security Engineer  
+  https://www.metacareers.com/profile/job_details/40971377985809315/
+- *(quiet)* Meta - Revenue Governance Manager  
+  https://www.metacareers.com/profile/job_details/1482829803819229/
+- *(quiet)* Meta - Revenue Data and Governance Manager  
+  https://www.metacareers.com/profile/job_details/1972071223955803/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/1133607676345910/
+- *(quiet)* Meta - Site Logistics Operations Specialist  (Weekend shift)  
+  https://www.metacareers.com/profile/job_details/1174692835146874/
+- *(quiet)* Meta - Data Science Manager, Product  
+  https://www.metacareers.com/profile/job_details/1419329117926909/
