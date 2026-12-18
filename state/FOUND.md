@@ -4159,3 +4159,22 @@
   https://www.metacareers.com/profile/job_details/1141335791853416/
 - *(quiet)* Meta - Tax Operations Manager  
   https://www.metacareers.com/profile/job_details/2107392413997738/
+
+## 2026-12-18 14:56
+
+- *(quiet)* Netflix - Sales Partner (APAC - Export)  
+  https://explore.jobs.netflix.net/careers/job/790320184671
+- *(quiet)* Netflix - Sr. Sales Partner (France) - 6 Month Contract  
+  https://explore.jobs.netflix.net/careers/job/790320190578
+- *(quiet)* Netflix - 2D FX Artist - Netflix Animation Studios  
+  https://explore.jobs.netflix.net/careers/job/790320176927
+- *(quiet)* Meta - Research Scientist Intern, Cross-Form-Factor Wearable Health &amp; Physiological AI  
+  https://www.metacareers.com/profile/job_details/1584010830440215/
+- *(quiet)* Meta - Data Scientist, Product  
+  https://www.metacareers.com/profile/job_details/1553981462703398/
+- *(quiet)* Meta - Partner Manager, Government Politics and Advocacy  
+  https://www.metacareers.com/profile/job_details/1168925102171753/
+- *(quiet)* Meta - ASIC Engineer, Design for Test  
+  https://www.metacareers.com/profile/job_details/1141624422205525/
+- *(quiet)* Meta - Escalations Manager, Global Response Operations  
+  https://www.metacareers.com/profile/job_details/1862410398245588/
