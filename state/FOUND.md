@@ -4133,3 +4133,22 @@
   https://www.metacareers.com/profile/job_details/1625547319594475/
 - *(quiet)* Meta - Project Manager, Product Data Operations - MSL  
   https://www.metacareers.com/profile/job_details/1848021223006437/
+
+## 2026-12-18 02:10
+
+- **ALERT Netflix** - Internet Measurement Research Intern - OpenConnect Edge & Traffic Control,  Summer 2027  
+  https://explore.jobs.netflix.net/careers/job/790320171999
+- **ALERT Netflix** - Video Algorithms & Media Systems Intern, Spring/Summer 2027  
+  https://explore.jobs.netflix.net/careers/job/790320138886
+- *(quiet)* Netflix - Software Engineer L4, Media Infra Systems & Observability  
+  https://explore.jobs.netflix.net/careers/job/790320175578
+- *(quiet)* Netflix - Executive Assistant, Content - Korea  
+  https://explore.jobs.netflix.net/careers/job/790320176541
+- *(quiet)* Netflix - Administrative Assistant - Global Affairs/Legal/Marketing, ANZ  
+  https://explore.jobs.netflix.net/careers/job/790320176764
+- *(quiet)* Meta - Policy Manager, Budget and Planning Management  
+  https://www.metacareers.com/profile/job_details/1775960613501724/
+- *(quiet)* Meta - Treasury Manager, Capital &amp; Performance  
+  https://www.metacareers.com/profile/job_details/1182031294274726/
+- *(quiet)* Meta - Full Stack Engineer, Central Growth  
+  https://www.metacareers.com/profile/job_details/967336483024875/
