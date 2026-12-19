@@ -4230,3 +4230,16 @@
   https://www.metacareers.com/profile/job_details/1174692835146874/
 - *(quiet)* Meta - Data Science Manager, Product  
   https://www.metacareers.com/profile/job_details/1419329117926909/
+
+## 2026-12-19 01:54
+
+- *(quiet)* Meta - Network Production Engineer - Systems  
+  https://www.metacareers.com/profile/job_details/2707337663040171/
+- *(quiet)* Meta - Associate General Counsel, AI  
+  https://www.metacareers.com/profile/job_details/2370743383693146/
+- *(quiet)* Meta - Hardware Engineer  
+  https://www.metacareers.com/profile/job_details/1670868001495706/
+- *(quiet)* Meta - Public Policy Director, Security  
+  https://www.metacareers.com/profile/job_details/1943285187038342/
+- *(quiet)* Meta - Quality Measurement Specialist  
+  https://www.metacareers.com/profile/job_details/1691384855945656/
