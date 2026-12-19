@@ -4243,3 +4243,24 @@
   https://www.metacareers.com/profile/job_details/1943285187038342/
 - *(quiet)* Meta - Quality Measurement Specialist  
   https://www.metacareers.com/profile/job_details/1691384855945656/
+
+## 2026-12-19 13:09
+
+- *(quiet)* Netflix - Specialist, Talent Experiences & Gifting - UCAN  
+  https://explore.jobs.netflix.net/careers/job/790320198858
+- *(quiet)* Netflix - Principal Creative Technologist, Art Direction - Games GenAI  
+  https://explore.jobs.netflix.net/careers/job/790320199217
+- *(quiet)* Netflix - CG Experimental Artist - Ink  
+  https://explore.jobs.netflix.net/careers/job/790320200449
+- *(quiet)* Netflix - Site Reliability Engineer 5, Edge Security & Reliability – Open Connect  
+  https://explore.jobs.netflix.net/careers/job/790320201066
+- *(quiet)* Netflix - Program Analyst, FPO Strategic Operations  
+  https://explore.jobs.netflix.net/careers/job/790320198561
+- *(quiet)* Netflix - Technical Director, Imaging - Netflix Animation Studios  
+  https://explore.jobs.netflix.net/careers/job/790320198863
+- *(quiet)* Netflix - CFX Artist - Netflix Animation Studios  
+  https://explore.jobs.netflix.net/careers/job/790320199441
+- *(quiet)* Netflix - Software Engineer 4 - Data Foundations  
+  https://explore.jobs.netflix.net/careers/job/790320199894
+- *(quiet)* Netflix - CG Experimental Artist- Ink  
+  https://explore.jobs.netflix.net/careers/job/790320200610
