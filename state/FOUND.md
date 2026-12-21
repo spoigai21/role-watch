@@ -4264,3 +4264,8 @@
   https://explore.jobs.netflix.net/careers/job/790320199894
 - *(quiet)* Netflix - CG Experimental Artist- Ink  
   https://explore.jobs.netflix.net/careers/job/790320200610
+
+## 2026-12-21 05:54
+
+- *(quiet)* Meta - GS Physical Security Operations, Area Lead  
+  https://www.metacareers.com/profile/job_details/2495000261308579/
