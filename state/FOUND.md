@@ -4276,3 +4276,36 @@
   https://www.metacareers.com/profile/job_details/1096443896755762/
 - *(quiet)* Meta - Commercial Sourcing Manager, ODM  
   https://www.metacareers.com/profile/job_details/2209189103138259/
+
+## 2026-12-21 21:51
+
+- *(quiet)* Netflix - Site Reliability Engineer 5 (SRE)  
+  https://explore.jobs.netflix.net/careers/job/790320063611
+- *(quiet)* Netflix - Manager, Site Reliability Engineering (SRE)  
+  https://explore.jobs.netflix.net/careers/job/790320063668
+- *(quiet)* Netflix - Senior Manager - Marketing Partnerships, Creative - India  
+  https://explore.jobs.netflix.net/careers/job/790320251949
+- *(quiet)* Meta - Director, Enterprise Platform Legal (Sales &amp; Partnerships)  
+  https://www.metacareers.com/profile/job_details/2433915370787674/
+- *(quiet)* Meta - Associate General Counsel, Security Legal  
+  https://www.metacareers.com/profile/job_details/1220089580446143/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1631617535230983/
+- *(quiet)* Meta - Escalations Manager, Global Response Operations   
+  https://www.metacareers.com/profile/job_details/1168799399028708/
+- *(quiet)* Meta - Software Engineer, iOS  
+  https://www.metacareers.com/profile/job_details/1633165088206590/
+- *(quiet)* Meta - Software Engineer (Product)  
+  https://www.metacareers.com/profile/job_details/972158015944364/
+- *(quiet)* Meta - Integrity Expert Enablement Specialist  
+  https://www.metacareers.com/profile/job_details/1618444803369050/
+- *(quiet)* Meta - Digital Design Engineer  
+  https://www.metacareers.com/profile/job_details/1729156851493432/
+- *(quiet)* Meta - Application Manager  
+  https://www.metacareers.com/profile/job_details/1615792219955083/
+- *(quiet)* Meta - Strategic Operations Lead, Infrastructure Supply Chain  
+  https://www.metacareers.com/profile/job_details/1485143910434470/
+- *(quiet)* Meta - Research Scientist Intern, Soft Materials  
+  https://www.metacareers.com/profile/job_details/1086502401129423/
+- *(quiet)* Meta - Business Development Manager, Telco Messaging &amp; API Partnerships  
+  https://www.metacareers.com/profile/job_details/2664058087376341/
