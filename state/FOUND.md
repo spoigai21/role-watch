@@ -4269,3 +4269,10 @@
 
 - *(quiet)* Meta - GS Physical Security Operations, Area Lead  
   https://www.metacareers.com/profile/job_details/2495000261308579/
+
+## 2026-12-21 13:42
+
+- *(quiet)* Meta - Commercial Sourcing Manager, ODM  
+  https://www.metacareers.com/profile/job_details/1096443896755762/
+- *(quiet)* Meta - Commercial Sourcing Manager, ODM  
+  https://www.metacareers.com/profile/job_details/2209189103138259/
