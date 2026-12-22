@@ -4366,3 +4366,22 @@
   https://www.metacareers.com/profile/job_details/1028996116950025/
 - *(quiet)* Meta - Commercial Sourcing Manager, ODM Sourcing  
   https://www.metacareers.com/profile/job_details/974625728914769/
+
+## 2026-12-22 09:41
+
+- *(quiet)* Netflix - Creative Producer, Marketing Partnerships Creative - Korea  
+  https://explore.jobs.netflix.net/careers/job/790320273682
+- *(quiet)* Netflix - Specialist, Production Health & Safety – APAC  
+  https://explore.jobs.netflix.net/careers/job/790320281979
+- *(quiet)* Netflix - Sales Solutions Lead, Latam  
+  https://explore.jobs.netflix.net/careers/job/790320273297
+- *(quiet)* Meta - Critical Operations Manager  
+  https://www.metacareers.com/profile/job_details/1191104166717755/
+- *(quiet)* Meta - Supply Chain Capacity Engineer - Business Enablement    
+  https://www.metacareers.com/profile/job_details/3619470651584996/
+- *(quiet)* Meta - Client Solution Manager, eCommerce (Tokyo)  
+  https://www.metacareers.com/profile/job_details/3410384422679511/
+- *(quiet)* Meta - Treasury Manager  
+  https://www.metacareers.com/profile/job_details/1162454883371561/
+- *(quiet)* Meta - Software Engineer, Android  
+  https://www.metacareers.com/profile/job_details/1805871593942690/
