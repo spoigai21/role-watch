@@ -4385,3 +4385,14 @@
   https://www.metacareers.com/profile/job_details/1162454883371561/
 - *(quiet)* Meta - Software Engineer, Android  
   https://www.metacareers.com/profile/job_details/1805871593942690/
+
+## 2026-12-22 17:14
+
+- *(quiet)* Netflix - Senior Software Engineer 5, Java Platform Team  
+  https://explore.jobs.netflix.net/careers/job/790304544155
+- *(quiet)* Netflix - Senior Manager, Facilities & Technical Operations  
+  https://explore.jobs.netflix.net/careers/job/790320033149
+- *(quiet)* Meta - Software Engineer, Backend (Technical Leadership) - Ads Infra and Ranking  
+  https://www.metacareers.com/profile/job_details/2103834143641313/
+- *(quiet)* Meta - Software Engineer, Full Stack - Ads Infra and Ranking  
+  https://www.metacareers.com/profile/job_details/3421177881408026/
