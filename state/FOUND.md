@@ -4309,3 +4309,60 @@
   https://www.metacareers.com/profile/job_details/1086502401129423/
 - *(quiet)* Meta - Business Development Manager, Telco Messaging &amp; API Partnerships  
   https://www.metacareers.com/profile/job_details/2664058087376341/
+
+## 2026-12-22 02:54
+
+- *(quiet)* Netflix - Administrative Assistant - Content, ANZ  
+  https://explore.jobs.netflix.net/careers/job/790320262360
+- *(quiet)* Netflix - Business Partner, Finance Procurement Operations  
+  https://explore.jobs.netflix.net/careers/job/790320272905
+- *(quiet)* Netflix - Collections Analyst, LATAM  
+  https://explore.jobs.netflix.net/careers/job/790320272906
+- *(quiet)* Netflix - Ad Operations Solutions Lead, LATAM  
+  https://explore.jobs.netflix.net/careers/job/790320273028
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/1385075853585083/
+- *(quiet)* Meta - Product Marketing Manager, Business Experiences  
+  https://www.metacareers.com/profile/job_details/1641813793959909/
+- *(quiet)* Meta - ASIC Engineer, Design Verification  
+  https://www.metacareers.com/profile/job_details/2150975465508798/
+- *(quiet)* Meta - ASIC Engineer, Design Verification  
+  https://www.metacareers.com/profile/job_details/1679977606935278/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/2150686428888451/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/2022366255149228/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1435698018748066/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1603473437930348/
+- *(quiet)* Meta - Technical Program Manager  
+  https://www.metacareers.com/profile/job_details/4099041130399756/
+- *(quiet)* Meta - Software Engineer, Infrastructure  
+  https://www.metacareers.com/profile/job_details/2180715022825228/
+- *(quiet)* Meta - MSL Business Operations Lead   
+  https://www.metacareers.com/profile/job_details/2401738340560228/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/2113846392549888/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/1077183915190935/
+- *(quiet)* Meta - Software Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1213381114967782/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/2326680978102421/
+- *(quiet)* Meta - ASIC Engineer, Emulation  
+  https://www.metacareers.com/profile/job_details/2241203016462012/
+- *(quiet)* Meta - Product Designer  
+  https://www.metacareers.com/profile/job_details/1729712192138253/
+- *(quiet)* Meta - Manager, Data &amp; Analytics  
+  https://www.metacareers.com/profile/job_details/1712138067367693/
+- *(quiet)* Meta - Software Engineer - Spatial Computing  
+  https://www.metacareers.com/profile/job_details/1889721088833773/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/2335486577027873/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/4613457905576736/
+- *(quiet)* Meta - Manager, Strategy &amp; Operations  
+  https://www.metacareers.com/profile/job_details/1028996116950025/
+- *(quiet)* Meta - Commercial Sourcing Manager, ODM Sourcing  
+  https://www.metacareers.com/profile/job_details/974625728914769/
