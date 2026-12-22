@@ -4396,3 +4396,40 @@
   https://www.metacareers.com/profile/job_details/2103834143641313/
 - *(quiet)* Meta - Software Engineer, Full Stack - Ads Infra and Ranking  
   https://www.metacareers.com/profile/job_details/3421177881408026/
+
+## 2026-12-22 21:58
+
+- *(quiet)* Netflix - Security Engineer 6, Application Security Enablement Engineering  
+  https://explore.jobs.netflix.net/careers/job/790320309469
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/2284544722467595/
+- *(quiet)* Meta - SEC Reporting Manager  
+  https://www.metacareers.com/profile/job_details/2278871193049971/
+- *(quiet)* Meta - Research Intern, Machine Perception for Input and Interaction (PhD)  
+  https://www.metacareers.com/profile/job_details/954075164459022/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1170241752590890/
+- *(quiet)* Meta - Software Engineer, Multimedia &amp; Multimodal AI  
+  https://www.metacareers.com/profile/job_details/1179914281250695/
+- *(quiet)* Meta - Production Engineer  
+  https://www.metacareers.com/profile/job_details/1200055949124180/
+- *(quiet)* Meta - Monetization Incentives Lead  
+  https://www.metacareers.com/profile/job_details/29634607806177757/
+- *(quiet)* Meta - Global Security Design &amp; Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1688447586058996/
+- *(quiet)* Meta - Global Security Design &amp; Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1482028456841875/
+- *(quiet)* Meta - MOFE Deployment  
+  https://www.metacareers.com/profile/job_details/1713521230163666/
+- *(quiet)* Meta - Network Engineer, Operations &amp; Support  
+  https://www.metacareers.com/profile/job_details/1747033630209085/
+- *(quiet)* Meta - Manager, Procurement Operations &amp; Source to Pay  
+  https://www.metacareers.com/profile/job_details/1701743568294425/
+- *(quiet)* Meta - Capacity Engineer, Data Center Power  
+  https://www.metacareers.com/profile/job_details/1114515371646131/
+- *(quiet)* Meta - Capacity Engineer, Data Center Power  
+  https://www.metacareers.com/profile/job_details/1115457674878736/
+- *(quiet)* Meta - Product Manager, Forward-Deployed  
+  https://www.metacareers.com/profile/job_details/2320793501830331/
+- *(quiet)* Meta - Software Engineer, Product   
+  https://www.metacareers.com/profile/job_details/2640447616470444/
