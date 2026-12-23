@@ -4478,3 +4478,10 @@
   https://www.metacareers.com/profile/job_details/2371617566946574/
 - *(quiet)* Meta - Technical Program Manager  
   https://www.metacareers.com/profile/job_details/2355872251876510/
+
+## 2026-12-23 08:21
+
+- *(quiet)* Netflix - Global Media Ops Specialist - APAC  
+  https://explore.jobs.netflix.net/careers/job/790320314795
+- *(quiet)* Meta - Production Engineer  
+  https://www.metacareers.com/profile/job_details/1896618758027186/
