@@ -4433,3 +4433,48 @@
   https://www.metacareers.com/profile/job_details/2320793501830331/
 - *(quiet)* Meta - Software Engineer, Product   
   https://www.metacareers.com/profile/job_details/2640447616470444/
+
+## 2026-12-23 01:58
+
+- *(quiet)* Netflix - Distributed Systems Engineer 6  
+  https://explore.jobs.netflix.net/careers/job/790320309926
+- *(quiet)* Netflix - Head of Live Sports Sales Development (US)  
+  https://explore.jobs.netflix.net/careers/job/790320310161
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/4503480619943127/
+- *(quiet)* Meta - Software Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1530708702250234/
+- *(quiet)* Meta - Software Engineer (Systems)  
+  https://www.metacareers.com/profile/job_details/2086110022265579/
+- *(quiet)* Meta - Software Engineer (Systems)  
+  https://www.metacareers.com/profile/job_details/1630079122041389/
+- *(quiet)* Meta - Software Engineer (Systems)  
+  https://www.metacareers.com/profile/job_details/1926054501729741/
+- *(quiet)* Meta - Product Designer  
+  https://www.metacareers.com/profile/job_details/1906777907122097/
+- *(quiet)* Meta - Technical Program Manager  
+  https://www.metacareers.com/profile/job_details/1126386997113911/
+- *(quiet)* Meta - Senior Data Scientist  
+  https://www.metacareers.com/profile/job_details/1018315140966528/
+- *(quiet)* Meta - Software Engineer, iOS  
+  https://www.metacareers.com/profile/job_details/1431630225750624/
+- *(quiet)* Meta - Data Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1167939459178411/
+- *(quiet)* Meta - Security Engineer  
+  https://www.metacareers.com/profile/job_details/1701897034667033/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1175501598509771/
+- *(quiet)* Meta - Technical Program Manager  
+  https://www.metacareers.com/profile/job_details/1741263556937331/
+- *(quiet)* Meta - Software Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1816550559629267/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/960109816485944/
+- *(quiet)* Meta - ASIC Engineer, Design  
+  https://www.metacareers.com/profile/job_details/1696085495552320/
+- *(quiet)* Meta - Software Engineer (Systems)  
+  https://www.metacareers.com/profile/job_details/1570526374374766/
+- *(quiet)* Meta - Data Center Site Selection Manager - Leasing  
+  https://www.metacareers.com/profile/job_details/2371617566946574/
+- *(quiet)* Meta - Technical Program Manager  
+  https://www.metacareers.com/profile/job_details/2355872251876510/
