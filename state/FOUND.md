@@ -4485,3 +4485,12 @@
   https://explore.jobs.netflix.net/careers/job/790320314795
 - *(quiet)* Meta - Production Engineer  
   https://www.metacareers.com/profile/job_details/1896618758027186/
+
+## 2026-12-23 15:52
+
+- *(quiet)* Meta - Client Partner - Financial Services  
+  https://www.metacareers.com/profile/job_details/1169040629421002/
+- *(quiet)* Meta - Network Engineer, Foundation &amp; Support  
+  https://www.metacareers.com/profile/job_details/1157623203700639/
+- *(quiet)* Meta - Technical Program Manager, eDiscovery Data Science &amp; Engineering (DSE)  
+  https://www.metacareers.com/profile/job_details/1478745077202332/
