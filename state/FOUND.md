@@ -4494,3 +4494,12 @@
   https://www.metacareers.com/profile/job_details/1157623203700639/
 - *(quiet)* Meta - Technical Program Manager, eDiscovery Data Science &amp; Engineering (DSE)  
   https://www.metacareers.com/profile/job_details/1478745077202332/
+
+## 2026-12-23 20:56
+
+- *(quiet)* Meta - Technical Solutions Consultant  
+  https://www.metacareers.com/profile/job_details/1475483788092881/
+- *(quiet)* Meta - MOFE Manufacturing Readiness  
+  https://www.metacareers.com/profile/job_details/1373697218136616/
+- *(quiet)* Meta - MOFE Technical Development  
+  https://www.metacareers.com/profile/job_details/1497515718628019/
