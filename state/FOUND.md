@@ -4503,3 +4503,12 @@
   https://www.metacareers.com/profile/job_details/1373697218136616/
 - *(quiet)* Meta - MOFE Technical Development  
   https://www.metacareers.com/profile/job_details/1497515718628019/
+
+## 2026-12-24 01:03
+
+- *(quiet)* Meta - Corporate Accounting Manager  
+  https://www.metacareers.com/profile/job_details/1170527559024641/
+- *(quiet)* Meta - Director, Strategic Initiatives  
+  https://www.metacareers.com/profile/job_details/1661606045269642/
+- *(quiet)* Meta - Director, Product Management - Central Product  
+  https://www.metacareers.com/profile/job_details/1031603826679930/
