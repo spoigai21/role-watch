@@ -4517,3 +4517,8 @@
 
 - *(quiet)* Netflix - Executive Assistant, Legal - APAC  
   https://explore.jobs.netflix.net/careers/job/790320317259
+
+## 2026-12-24 20:21
+
+- *(quiet)* Meta - Senior Staff Software Engineer, MTIA AI Accelerator Accuracy &amp; Numerics  
+  https://www.metacareers.com/profile/job_details/2380577842470820/
