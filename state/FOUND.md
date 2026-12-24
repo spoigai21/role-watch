@@ -4512,3 +4512,8 @@
   https://www.metacareers.com/profile/job_details/1661606045269642/
 - *(quiet)* Meta - Director, Product Management - Central Product  
   https://www.metacareers.com/profile/job_details/1031603826679930/
+
+## 2026-12-24 07:18
+
+- *(quiet)* Netflix - Executive Assistant, Legal - APAC  
+  https://explore.jobs.netflix.net/careers/job/790320317259
