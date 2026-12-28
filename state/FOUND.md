@@ -4522,3 +4522,8 @@
 
 - *(quiet)* Meta - Senior Staff Software Engineer, MTIA AI Accelerator Accuracy &amp; Numerics  
   https://www.metacareers.com/profile/job_details/2380577842470820/
+
+## 2026-12-28 17:35
+
+- *(quiet)* Meta - Strategic Cost Manager, Infrastructure Data Centers  
+  https://www.metacareers.com/profile/job_details/1435584105043784/
