@@ -4590,3 +4590,42 @@
   https://www.metacareers.com/profile/job_details/1690759166182053/
 - *(quiet)* Meta - Commercial Sourcing Manager, Mechanical and Modular Categories  
   https://www.metacareers.com/profile/job_details/1521757099831386/
+
+## 2026-12-29 22:22
+
+- *(quiet)* Netflix - Global Media Operations Specialist, EMEA  
+  https://explore.jobs.netflix.net/careers/job/790320421438
+- *(quiet)* Meta - Software Engineer, ML  
+  https://www.metacareers.com/profile/job_details/1643567554209923/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1957352641897209/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/1980138896302704/
+- *(quiet)* Meta - Strategic Sourcing Manager  
+  https://www.metacareers.com/profile/job_details/1194968439890955/
+- *(quiet)* Meta - Software Engineer (Android)  
+  https://www.metacareers.com/profile/job_details/3034787196888006/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/2033225534322260/
+- *(quiet)* Meta - Product Marketing Manager  
+  https://www.metacareers.com/profile/job_details/1875491673760340/
+- *(quiet)* Meta - Data Engineer, Analytics  
+  https://www.metacareers.com/profile/job_details/1717395896720243/
+- *(quiet)* Meta - Data Scientist, Analytics  
+  https://www.metacareers.com/profile/job_details/29552755241001704/
+- *(quiet)* Meta - Scaled Enablement Manager  
+  https://www.metacareers.com/profile/job_details/1200936749081467/
+- *(quiet)* Meta - Software Engineer (Systems)  
+  https://www.metacareers.com/profile/job_details/1689569252609655/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1583320836941861/
+- *(quiet)* Meta - Manufacturing Quality Engineer  
+  https://www.metacareers.com/profile/job_details/1686130606298232/
+- *(quiet)* Meta - QA Engineering Lead  
+  https://www.metacareers.com/profile/job_details/1157975877104664/
+- *(quiet)* Meta - Software Engineer - Systems  
+  https://www.metacareers.com/profile/job_details/1170633928941703/
+- *(quiet)* Meta - Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking  
+  https://www.metacareers.com/profile/job_details/2476525999792397/
+- *(quiet)* Meta - Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking  
+  https://www.metacareers.com/profile/job_details/1884947805883133/
