@@ -4560,3 +4560,24 @@
   https://www.metacareers.com/profile/job_details/969104649572753/
 - *(quiet)* Meta - Regulatory Readiness Program Manager  
   https://www.metacareers.com/profile/job_details/2408326996652440/
+
+## 2026-12-29 08:21
+
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/1688435655553539/
+- *(quiet)* Meta - DFX Manufacturing Engineer  
+  https://www.metacareers.com/profile/job_details/1820926619136280/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1447201557503496/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1864104884808218/
+- *(quiet)* Meta - Data Engineer, Analytics  
+  https://www.metacareers.com/profile/job_details/1721502346224644/
+- *(quiet)* Meta - Art Director  
+  https://www.metacareers.com/profile/job_details/1206110849029302/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/2041601249825323/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/908559655650427/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/1545399120674825/
