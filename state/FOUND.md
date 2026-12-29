@@ -4581,3 +4581,12 @@
   https://www.metacareers.com/profile/job_details/908559655650427/
 - *(quiet)* Meta - Software Engineer, Machine Learning  
   https://www.metacareers.com/profile/job_details/1545399120674825/
+
+## 2026-12-29 16:37
+
+- *(quiet)* Meta - Software Engineer, Systems ML - Frameworks / Compilers / Kernels  
+  https://www.metacareers.com/profile/job_details/1840012173969619/
+- *(quiet)* Meta - Executive Protection Operations Lead  
+  https://www.metacareers.com/profile/job_details/1690759166182053/
+- *(quiet)* Meta - Commercial Sourcing Manager, Mechanical and Modular Categories  
+  https://www.metacareers.com/profile/job_details/1521757099831386/
