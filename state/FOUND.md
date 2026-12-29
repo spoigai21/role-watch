@@ -4527,3 +4527,36 @@
 
 - *(quiet)* Meta - Strategic Cost Manager, Infrastructure Data Centers  
   https://www.metacareers.com/profile/job_details/1435584105043784/
+
+## 2026-12-29 01:14
+
+- *(quiet)* Meta - Content Designer  
+  https://www.metacareers.com/profile/job_details/1617201660104678/
+- *(quiet)* Meta - Production Engineer  
+  https://www.metacareers.com/profile/job_details/1692800585841002/
+- *(quiet)* Meta - Sensor Characterization Test System Engineer  
+  https://www.metacareers.com/profile/job_details/1495307885284022/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/4174376409533796/
+- *(quiet)* Meta - Production Engineer  
+  https://www.metacareers.com/profile/job_details/1424516936229124/
+- *(quiet)* Meta - Preconstruction Manager  
+  https://www.metacareers.com/profile/job_details/2393605391403407/
+- *(quiet)* Meta - Software Engineer, Machine Learning  
+  https://www.metacareers.com/profile/job_details/1179649934451406/
+- *(quiet)* Meta - Software Engineer, iOS  
+  https://www.metacareers.com/profile/job_details/1699326024937141/
+- *(quiet)* Meta - Principal, Regulatory Affairs, Medical Devices  
+  https://www.metacareers.com/profile/job_details/1567974541826977/
+- *(quiet)* Meta - Account Manager, SMB, CEE Region  
+  https://www.metacareers.com/profile/job_details/30074803715536707/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/2557535021423887/
+- *(quiet)* Meta - Product Growth Analyst  
+  https://www.metacareers.com/profile/job_details/2268617957253836/
+- *(quiet)* Meta - Software Engineer  
+  https://www.metacareers.com/profile/job_details/2023573541674193/
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/969104649572753/
+- *(quiet)* Meta - Regulatory Readiness Program Manager  
+  https://www.metacareers.com/profile/job_details/2408326996652440/
