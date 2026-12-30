@@ -4665,3 +4665,8 @@
 
 - *(quiet)* Meta - Finance and Business Operations Manager, Facebook  
   https://www.metacareers.com/profile/job_details/2372364560183020/
+
+## 2026-12-30 22:51
+
+- *(quiet)* Meta - Data Center Capacity &amp; Network Manager   
+  https://www.metacareers.com/profile/job_details/1465440579993286/
