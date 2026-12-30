@@ -4660,3 +4660,8 @@
   https://www.metacareers.com/profile/job_details/1195614939707570/
 - *(quiet)* Meta - Data Scientist, Product Analytics  
   https://www.metacareers.com/profile/job_details/2222926351677527/
+
+## 2026-12-30 17:26
+
+- *(quiet)* Meta - Finance and Business Operations Manager, Facebook  
+  https://www.metacareers.com/profile/job_details/2372364560183020/
