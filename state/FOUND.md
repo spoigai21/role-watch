@@ -4629,3 +4629,34 @@
   https://www.metacareers.com/profile/job_details/2476525999792397/
 - *(quiet)* Meta - Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking  
   https://www.metacareers.com/profile/job_details/1884947805883133/
+
+## 2026-12-30 02:49
+
+- *(quiet)* Meta - Software Engineer, Systems  
+  https://www.metacareers.com/profile/job_details/1485586263688079/
+- *(quiet)* Meta - Manufacturing Quality Engineer  
+  https://www.metacareers.com/profile/job_details/2620015085187521/
+- *(quiet)* Meta - Leadership Sourcer, Infrastructure  
+  https://www.metacareers.com/profile/job_details/1849177283023720/
+- *(quiet)* Meta - Technical Accounting Manager, M&amp;A  
+  https://www.metacareers.com/profile/job_details/2695412760880172/
+- *(quiet)* Meta - Research Scientist  
+  https://www.metacareers.com/profile/job_details/2260914021140802/
+- *(quiet)* Meta - Data Scientist   
+  https://www.metacareers.com/profile/job_details/1443966497808163/
+- *(quiet)* Meta - Software Engineering Manager  
+  https://www.metacareers.com/profile/job_details/1724264749229109/
+- *(quiet)* Meta - Software Engineer (Infrastructure) Ads Data Serving Platform  
+  https://www.metacareers.com/profile/job_details/1177978781381229/
+- *(quiet)* Meta - Business Operations Manager, Instagram and Threads  
+  https://www.metacareers.com/profile/job_details/1848745856375883/
+- *(quiet)* Meta - Software Engineer, Android  
+  https://www.metacareers.com/profile/job_details/1038090659364881/
+- *(quiet)* Meta - Product Marketing Manager, Threads  
+  https://www.metacareers.com/profile/job_details/4668118953405347/
+- *(quiet)* Meta - Product Cost Engineer  
+  https://www.metacareers.com/profile/job_details/1892622688602486/
+- *(quiet)* Meta - GWS Strategic Program Manager  
+  https://www.metacareers.com/profile/job_details/1195614939707570/
+- *(quiet)* Meta - Data Scientist, Product Analytics  
+  https://www.metacareers.com/profile/job_details/2222926351677527/
