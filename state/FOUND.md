@@ -4670,3 +4670,8 @@
 
 - *(quiet)* Meta - Data Center Capacity &amp; Network Manager   
   https://www.metacareers.com/profile/job_details/1465440579993286/
+
+## 2026-12-31 18:12
+
+- *(quiet)* Meta - GTM Strategy &amp; Operations Lead, EMEA Enterprise  
+  https://www.metacareers.com/profile/job_details/1207169961830159/
